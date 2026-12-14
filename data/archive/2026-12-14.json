@@ -1,0 +1,678 @@
+{
+  "generated_at": "2026-12-14T14:57:57.831607+00:00",
+  "generated_date": "2026-12-14",
+  "queries": {
+    "traffic_ranking": {
+      "purpose": "AI tool traffic rankings",
+      "query": "top AI websites traffic ranking monthly visits 2025 2026 ChatGPT Gemini DeepSeek Claude Perplexity",
+      "answer": "According to the sources, in 2026, AI tools collectively drew 144.19 billion web visits, with three chatbots—ChatGPT, Gemini, and Claude—accounting for 86% of new web visits. Leading the pack was ChatGPT with 51.55 billion web visits, followed by Gemini with 11.68 billion web visits, and Claude with 1.14 billion web visits. Notably, Gemini saw a significant surge, moving from fourth place in 2025 to second in 2026, with its web visits more than quadrupling. Perplexity AI, however, dropped from ninth to tenth place, experiencing a decline in monthly web visits.",
+      "result_count": 8,
+      "snippets": [
+        {
+          "title": "Top 10 Most Used AI Tools in 2026, Ranked by Web Traffic",
+          "url": "https://factsfigs.com/projects/ai-tools/top-10-ai-tools-by-web-traffic",
+          "snippet": "# AI Traffic Leader · 1.8B Monthly Visits\nTraffic and active-user figures are estimates from the same Kaggle dataset used throughout this post, not official numbers reported by the companies themselves.\n\nAdoption\n\nThe 4.13 billion monthly visits split unevenly across the top 10, and the shape of that split says as much as the total itself. The top three tools — ChatGPT, Gemini, and Canva AI — account for roughly 3.05 billion visits between them, or about 74% of all traffic in this ranking. The r"
+        },
+        {
+          "title": "Analysis of Top AI Search Engines: Who Is Catching Up to ChatGPT?",
+          "url": "https://www.seranking.com/blog/ai-traffic-research-study",
+          "snippet": "# AI traffic grew 16x from 2024 to 2026: Here are the top AI search engines driving visits to websites\nTo answer that, we analyzed AI referral traffic from major AI search engines, including ChatGPT, Gemini, Perplexity, Microsoft Copilot, Claude, DeepSeek, and Grok.\n\nHere’s what we found.\n- Website traffic from AI search engines grew 16x from 2024 to 2026.\nAI platforms now account for 0.32% of all website traffic, up from 0.24% in 2025 and 0.02% in 2024.\n- ChatGPT, Gemini, Perplexity, Copilot, a"
+        },
+        {
+          "title": "80 Most Popular AI Tools Ranked (November 2026)",
+          "url": "https://explodingtopics.com/blog/most-popular-ai-tools",
+          "snippet": "# 80 Most Popular AI Tools Ranked (November 2026)\nChatGPT is the most popular AI tool, with 4.99 billion website visits in October 2026, according to Semrush. That's almost half (47.11%) of all visits to the 80 AI tools we track. Google Gemini (1.18 billion), Claude (1.15 billion) and Canva (867.0 million) are next.\n\nClaude grew fastest of the three biggest AI assistants. Its visits rose 55.2% between June and October 2026, leaving it about 31 million visits behind Gemini. Perplexity and Kimi bo"
+        },
+        {
+          "title": "2027 AI Tools Ranking Index: The Most Visited AI Tools",
+          "url": "https://onelittleweb.com/data-studies/ai-tools-ranking-index",
+          "snippet": "# Key findings\n- AI tools drew 144.19B web visits in Period 2026, up 30.4% from 110.59B in Period 2025. That is about 395 million web visits a day, on average.\n- Three chatbots took 86% of the new web visits. Compared with Period 2025, ChatGPT, Gemini, and Claude added 28.93B web visits between them, out of 33.61B new web visits. The other 6,051 tools added a net of 4.67B.\n- ChatGPT still leads by a mile. It drew 51.55B web visits (+36.9%), more than the next nine tools combined (44.26B). That i"
+        },
+        {
+          "title": "Which of the top 1,000 websites get the most visits from AI chatbots, and which chatbot sends them (September 2026) - DEV Community",
+          "url": "https://dev.to/locaihost_data/which-of-the-top-1000-websites-get-the-most-visits-from-ai-chatbots-and-which-chatbot-sends-them-36n1",
+          "snippet": "Five findings:\n- ChatGPT was the top AI referrer at 718 of 793 sites (91%). Similarweb ranks the chatbots for 793 of the sites. Gemini came first at 41, Claude at 14 and Perplexity at 13. Gemini came first at YouTube, and at chatgpt.com, where ChatGPT itself isn't in the ranking.\n- Research, government and reference sites get the biggest share. Leaving out AI companies' own sites, oecd.org (8.9%), nist.gov (7.2%) and who.int (6.8%) had the highest share of visits from AI chatbots. Government sit"
+        },
+        {
+          "title": "Analysis of Top AI Search Engines: Who Is Catching Up to ChatGPT?",
+          "url": "https://seranking.com/blog/ai-traffic-research-study",
+          "snippet": "# AI traffic grew 16x from 2024 to 2026: Here are the top AI search engines driving visits to websites\nAI platforms now account for 0.32% of all website traffic, up from 0.24% in 2025 and 0.02% in 2024.\n* ChatGPT, Gemini, Perplexity, Copilot, and Claude are the top AI search engines sending traffic to websites in 2026.\nChatGPT leads with 74.78% of AI referral traffic, followed by Gemini at 11.56%, Perplexity at 7.23%, Copilot at 3.51%, and Claude at 2.62%.\n* Although ChatGPT now dominates, the s"
+        },
+        {
+          "title": "Tech Informer on Instagram: \"ChatGPT continues to dominate the AI space in 2026, with nearly 4.96 billion monthly website visits.…\"",
+          "url": "https://www.instagram.com/p/Dg1oOE-xcMp",
+          "snippet": "# Tech Informer on Instagram: \"ChatGPT continues to dominate the AI space in 2026, with nearly 4.96 billion monthly website visits.…\"\n\nChatGPT continues to dominate the AI space in 2026, with nearly 4.96 billion monthly website visits. Google Gemini and Claude take the second and third spots, while Canva ranks fourth with over 860 million visits. DeepSeek, Character AI, Grok and Perplexity also feature among the top 15. The rankings show just how popular AI platforms have become, with millions o"
+        },
+        {
+          "title": "Top AI chatbots by estimated monthly website visits (2026) ChatGPT - ~5.4B visits/month Gemini - ~1.1B Claude - ~320M+ DeepSeek - ~210M+ Grok - ~180M+ Perplexity - ~155M Character.AI - ~150M+ Microsoft Copilot - ~120M+ Poe - ~70M+ You.com - ~25M+ The gap is still massive. ChatGPT alone gets more traffic than the next several AI chatbots combined. Source: Similarweb + 2026 web traffic estimates.",
+          "url": "https://www.threads.com/@stackscan/post/DYPEzRUmnZi/top-ai-chatbots-by-estimated-monthly-website-visits-chat-gpt-b-visits-month",
+          "snippet": "Home New thread Search Messages Activity Profile Insights Log in More Thread 210 views stackscan 05/12/26 Top AI chatbots by estimated monthly website visits (2026) ChatGPT - ~5.4B visits/month Gemini - ~1.1B Claude - ~320M+ DeepSeek - ~210M+ Grok - ~180M+ Perplexity - ~155M Character.AI - ~150M+ Microsoft Copilot - ~120M+ Poe - ~70M+ You.com - ~25M+ The gap is still massive. ChatGPT alone gets more traffic than the next several AI chatbots combined. Source: Similarweb + 2026 web traffic estimat"
+        }
+      ]
+    },
+    "market_share": {
+      "purpose": "Market share trends",
+      "query": "AI chatbot market share traffic percentage ChatGPT Gemini DeepSeek 2026",
+      "answer": "According to the sources, in October 2026, the AI chatbot market share traffic percentages were as follows: ChatGPT held 55.7% of worldwide AI chatbot web traffic, Google Gemini held 24.2%, and Claude held 11.5%. DeepSeek had 3.4%, Grok 2.3%, Microsoft Copilot 1.5%, and Perplexity 0.9%. The sources also noted that in August 2026, 55.5% of generative AI website visits went to ChatGPT, while Gemini had 25.6% and Claude had 9.3%. The market share percentages varied slightly across different sources, but they all agreed on the leading positions of these chatbots.",
+      "result_count": 8,
+      "snippets": [
+        {
+          "title": "AI Market Share 2026: ChatGPT 56%, Gemini 25%, Claude 9.6%",
+          "url": "https://aibusinessweekly.net/p/ai-market-share-2026#:~:text=AI%20Market%20Share%202026%3A%20ChatGPT%2C%20Gemini%2C%20Claude%20and%20the,and%2027.9%25%20of%20web%20traffic.",
+          "snippet": "ChatGPT holds 55.7% of worldwide AI chatbot web traffic as of October 2026, according to Similarweb, down from 71.8% a year earlier. Google Gemini holds 24.2% and Claude 11.5%, up almost two points in a month. In September, the latest month with figures for the smaller players, DeepSeek had 3.4%, Grok 2.3%, Microsoft Copilot 1.5% and Perplexity 0.9%. In mobile apps, ChatGPT fell below 50% of AI assistant users for the first time in March 2026, according to Sensor Tower. And in business, Anthropi"
+        },
+        {
+          "title": "LLM Market Share 2026: ChatGPT, Gemini, Claude and More",
+          "url": "https://www.usecarly.com/blog/llm-market-share",
+          "snippet": "# LLM Market Share 2026: ChatGPT, Gemini, Claude and More\n## AI chatbot market share by web traffic\n55.5% of generative AI website visits went to ChatGPT in Similarweb’s August 2026 update, published September 7, 2026 (Similarweb, 2026).\n| Chatbot | A year earlier | 6 months earlier | 3 months earlier | August 2026 |\n|---|---|---|---|---|\n| ChatGPT | 73.3% | 56.7% | 52.7% | 55.5% |\n| Gemini | 12.9% | 25.4% | 27.8% | 25.6% |\n| Claude | 1.9% | 6.0% | 9.2% | 9.3% |\n| DeepSeek | 4.0% | 3.4% | 3.6% |"
+        },
+        {
+          "title": "Top Generative AI Chatbots & LLMs by Market Share | Momentic",
+          "url": "https://momenticmarketing.com/blog/top-ai-chatbots",
+          "snippet": "# Top AI Chatbots and Assistants by Market Share August 2026\n## Which AI chatbot has the largest market share in 2026?\nChatGPT has the largest AI chatbot web-visit share in 2026, at 53.9% of worldwide web visits among the seven largest generative AI chatbots in August 2026. Together the seven drew a combined 10.40 billion web visits that month. The market is two-tiered. ChatGPT and Google Gemini together hold about 82% of measured visits, and the other five assistants split the remaining 18%.\n\nW"
+        },
+        {
+          "title": "AI Chatbot Statistics 2026: Users & Market Share | SeoProfy",
+          "url": "https://seoprofy.com/blog/ai-chatbot-statistics#chatbot-statistics-by-region-global-local-differences",
+          "snippet": "# AI Chatbot Market Share Statistics\nWorldwide, ChatGPT held 80.48% of AI chatbot market share in September 2026. Google Gemini came second with 10.91%, nearly twice the share of Perplexity. Every other chatbot stayed below 2%.\n|  |  |\n|---|---|\n| Chatbot name | Market share |\n| ChatGPT | 80.48% |\n| Google Gemini | 10.91% |\n| Perplexity | 5.85% |\n| Microsoft Copilot | 1.79% |\n| Claude | 0.95% |\n| DeepSeek | 0.02% | [...] \nAI Chatbot Market Share in Europe\n|  |  |\n|---|---|\n| Chatbot name | Marke"
+        },
+        {
+          "title": "The 7 most-used AI chatbots ranked by share of web traffic in 2026",
+          "url": "https://qz.com/most-used-ai-chatbots-web-traffic-2026-visual-capitalist",
+          "snippet": "\\## 2. Gemini climbs to 25.0% of chatbot visits\n\nGemini, Google $GOOGL's chatbot, drew 2,615 million website visits in September 2026, good for a 25.0% slice of all chatbot web traffic. Its share stood at 13.6% in October 2025. The 11.4-percentage-point climb marks the biggest gain any chatbot posted between those two months, and it left Gemini with a portion close to double its earlier size.\n\nChatGPT's lead over Gemini shrank from 58.2 percentage points in October 2025 to 31.4 points in Septemb"
+        },
+        {
+          "title": "AI Chatbot Market Share: ChatGPT vs Gemini vs Claude",
+          "url": "https://explodingtopics.com/blog/ai-chatbot-market-share",
+          "snippet": "# AI Chatbot Market Share: ChatGPT vs Gemini vs Claude (November 2026)\n## What Is the AI Chatbot Market Share in 2026?\nHere's a breakdown of AI chatbot market share by website visits in June 2026:\n|  |  |  |  |\n|---|---|---|---|\n| AI Chatbot | Website | Visits (June 2026) | Share of Visits |\n| ChatGPT | chatgpt.com | 5.32 billion | 64.83% |\n| Gemini | gemini.google.com | 1.14 billion | 13.86% |\n| Claude | claude.ai | 967.9 million | 11.79% |\n| DeepSeek | deepseek.com | 318.8 million | 3.88% |\n| "
+        },
+        {
+          "title": "Top AI Chatbots Market Share 2026",
+          "url": "https://posts.terabox.com/hub/who-is-winning-the-ai-chatbot-market-share-race-in-2026",
+          "snippet": "| Chatbot | Global Web Share | Monthly Visits (Est.) | Primary Strength |\n|---|---|---|---|\n| ChatGPT | 53.9% | 5.6 Billion | General Purpose / Research |\n| Gemini | 27.9% | 2.9 Billion | Google Ecosystem / Search |\n| Claude | 9.2% | 952.6 Million | Coding / Nuanced Writing |\n| DeepSeek | 4.1% | 425 Million | Cost-Efficiency / Logic |\n| Grok | 2.4% | 248 Million | Real-time X Integration |\n| Perplexity | 1.3% | 135 Million | Citated Search |\n| Microsoft Copilot | 1.3% | 135 Million | Office Inte"
+        },
+        {
+          "title": "AI Chatbot Market Share 2026: Similarweb Analysis | ChatGPT vs Gemini",
+          "url": "https://vertu.com/lifestyle/ai-chatbot-market-share-2026-chatgpt-drops-to-68-as-google-gemini-surges-to-18-2",
+          "snippet": "# Complete AI Chatbot Market Share Breakdown: January 2026\nGoogle Gemini : 18.2% market share\n- 650 million monthly active users (up from 450M in July 2025)\n- Year-over-year growth: +237% (largest among major platforms)\n- Referral traffic growth: +388% year-over-year\nDeepSeek : 4% market share\n- Strong presence in Asian markets\n- Competitive pricing strategy driving adoption\nGrok (X.AI) : 2.9% market share\n- Modest but steady growth\n- Integration with X platform (formerly Twitter)\nPerplexity : 2"
+        }
+      ]
+    },
+    "market_size": {
+      "purpose": "Market size projections",
+      "query": "generative AI market size forecast 2026 2027 2030 revenue growth",
+      "answer": "The global generative AI market size is projected to reach $83–161 billion in 2026, with forecasts pointing to over $890 billion by 2032 at a CAGR above 40 percent. By 2035, the market is expected to reach USD 716,116.5 million with a CAGR of 43.4% from 2027 to 2035. The market is anticipated to demonstrate an annual growth rate of 22.36% from 2026 to 2032, leading to a market volume of US$1.34tn by 2032. The market size in 2026 is projected to be US$399.73bn, and by 2033, it is expected to reach USD 900.74 Bn with a CAGR of 33.2% from 2026 to 2033.",
+      "result_count": 8,
+      "snippets": [
+        {
+          "title": "Generative AI Market Size, Trends and Growth (2026–2032)",
+          "url": "https://www.nadcab.com/blog/generative-ai-market-size-trends-forecast",
+          "snippet": "# Key Takeaways\n- The global generative AI market size is projected to reach $83–161 billion in 2026, with forecasts pointing to over $890 billion by 2032 at a CAGR above 40 percent.\n- The UAE ranks among the top global nations for AI adoption with over 80 percent of employees using AI tools regularly, making Dubai a critical hub for generative AI market growth in the Middle East.\n- India is the fastest-growing regional market in Asia Pacific, projected to surpass $8.3 billion in generative AI r"
+        },
+        {
+          "title": "Generative Ai Market Outlook, 2035",
+          "url": "https://www.grandviewresearch.com/horizon/outlook/generative-ai-market-size/global",
+          "snippet": "# Global Generative Ai Market Size & Outlook, 2027-2035\n## Global generative ai market outlook highlights\n## Ask a question about the generative ai market\n\n- The global generative ai market outlook generated a revenue of USD 29,628.6 million in 2026 and is expected to reach USD 716,116.5 million by 2035.\n- The market is expected to grow at a CAGR (2027 - 2035) of 43.4% by 2035.\n- In terms of segment, software accounted for a revenue of USD 25,462.7 million in 2026.\n- Services is the most lucrati"
+        },
+        {
+          "title": "Generative AI Market Size & Growth Forecast [2026-2034]",
+          "url": "https://www.demandsage.com/generative-ai-market-size",
+          "snippet": "# Generative AI Market Size & Growth Forecast [2026-2034]\n## Generative AI Market Size Forecast (2026-2034)\nThe table below shows the projected changes in the market size of Gen AI.\n| Year | Market Size (USD Billion) | Year-over-Year Growth | Growth Rate (%) |\n| --- | --- | --- | --- |\n| 2025 | $37.89 | +$12.03 | 46.5% |\n| 2026 | $55.51 | +$17.62 | 46.5% |\n| 2027 | $81.32 | +$25.81 | 46.5% |\n| 2028 | $119.13 | +$37.81 | 46.5% |\n| 2029 | $174.62 | +$55.49 | 46.6% |\n| 2030 | $255.67 | +$81.05 | 46"
+        },
+        {
+          "title": "Generative AI - Worldwide | Statista Market Forecast",
+          "url": "https://www.statista.com/outlook/tmo/artificial-intelligence/generative-ai/worldwide",
+          "snippet": "# Generative AI - Worldwide\nWorldwide\n- The projected value of the Generative AI market worldwide is expected to reach US$399.73bn in 2026.\n- This market segment is anticipated to demonstrate an annual growth rate of 22.36% from 2026 to 2032 (CAGR 2026-2032), leading to a market volume of US$1.34tn by 2032.\n- In terms of global comparison, United States is projected to generate the highest value, amounting to US$325.28bn0 in 2026.\n- Worldwide, there is a growing demand for generative AI technolo"
+        },
+        {
+          "title": "Generative AI Market Trends, Share and Forecast, 2026-2033",
+          "url": "https://www.coherentmarketinsights.com/industry-reports/generative-ai-market",
+          "snippet": "# GENERATIVE AI MARKET SIZE AND SHARE ANALYSIS - GROWTH TRENDS AND FORECASTS (2026-2033)\nRevenue, 2026USD 121.10 Bn\n\nForecast Year, 2033USD 900.74 Bn\n\nCAGR, 2026 – 203333.2%\n\nReport CoverageGlobal\n\n## Generative AI Market Size and Trends - 2026 to 2033\n\nGlobal generative AI market is estimated to be valued at USD 121.10 Bn in 2026and is expected to reach USD 900.74 Bn by 2033, exhibiting a compound annual growth rate (CAGR) of 33.2% from 2026 to 2033. [...] \n## Recent Developments\n* In June 2025"
+        },
+        {
+          "title": "Generative AI Market Size, Share, Trends, and Forecast, 2026-2033 | Revenue to Hit USD 324.68 Billion as Cloud Scale and Enterprise Automation Fuel 40.8% CAGR",
+          "url": "https://finance.yahoo.com/technology/ai/articles/generative-ai-market-size-share-160900794.html",
+          "snippet": "The global generative AI market was valued at an estimated USD 22.21 billion in 2025 and is projected to reach USD 324.68 billion by 2033. The market is expected to expand at a compound annual growth rate of 40.8% from 2026 to 2033, supported by accelerating enterprise adoption, workflow modernization, and continued advances in AI-driven technologies.\n\nDemand for generative AI applications is increasing across industries as organizations adopt super-resolution, text-to-image conversion, text-to-"
+        },
+        {
+          "title": "Artificial Intelligence (AI) Software Market Size: 2024 to 2030",
+          "url": "https://www.abiresearch.com/news-resources/chart-data/report-artificial-intelligence-market-size-global",
+          "snippet": "# Generative AI Market Outlook\nABI Research forecasts the generative AI market size to grow at a CAGR of 29%, increasing from US$37.1 billion in 2024 to US$220 billion by 2030. Today, North American firms invest most in generative AI software applications, accounting for more than half of total revenue. However, Asia-Pacific will take the lead by 2027 as China and the rest of the region’s vast industrial and enterprise space adopts generative AI. Most generative AI market activity will involve s"
+        },
+        {
+          "title": "Generative AI Market Report 2026-2033, by Offering, Geo, Tech",
+          "url": "https://www.marketsandmarkets.com/Market-Reports/generative-ai-market-142870584.html",
+          "snippet": "# Generative AI Market\n## Market Size and Forecast:\n* Market Size Value in 2025: USD 119.51 Billion\n* Market Size Value in 2026: USD 185.45 Billion\n* Revenue Forecast in 2033: USD 1,658.97 Billion\n* Growth Rate: CAGR of 36.8% from 2026 to 2033\n* Data available from 2021 to 2033\n* US Generative AI Market\n  + Market size USD 25.78 billion in 2025\n  + Market forecast USD 279.44 billion in 2032\n  + Market Growing at a CAGR of 40.6%\n* Europe Generative AI Market\n  + Market size USD 16.56 billion in 2"
+        }
+      ]
+    },
+    "trends": {
+      "purpose": "Key market trends",
+      "query": "AI industry trends 2026 agentic AI MCP protocol enterprise adoption",
+      "answer": "In 2026, the AI industry is witnessing a significant trend towards the adoption of the Model Context Protocol (MCP) as an enterprise standard, with 41% of enterprises adopting it by the end of the year. This rapid adoption is driven by the protocol's cross-vendor support, its alignment with major cloud providers, and its role in enabling multi-agent systems and secure data access. Despite the widespread planning to deploy agentic AI, only 24% of businesses have established the necessary governance controls, highlighting a gap between deployment speed and oversight maturity. The MCP's adoption is also seen as a critical factor in the broader agentic AI market, which is projected to reach $45 billion by 2030.",
+      "result_count": 8,
+      "snippets": [
+        {
+          "title": "MCP Becomes Enterprise AI Standard: 41% Adoption in 2026 | THE D*AI*LY BRIEF",
+          "url": "https://www.beri.net/article/mcp-enterprise-standard-2026",
+          "snippet": "# MCP Becomes Enterprise AI Standard: 41% Adoption in 2026\nIf you're a CTO or VP of Engineering evaluating AI vendors right now, you're already seeing this shift. The procurement question has changed from \"Can your platform integrate with our systems?\" to \"Does your platform expose capabilities via MCP?\" Vendors that answer no are explaining themselves. Vendors that answer yes are being slotted into agentic stacks that nobody had on the architecture diagram a year ago.\n\nHere's what happened, why"
+        },
+        {
+          "title": "Model Context Protocol (MCP) Reaches 40 Percent Enterprise Adoption by Q3 2026 Becoming De Facto AI Agent Interoperability Standard | Predictions - Crashbytes",
+          "url": "https://crashbytes.com/predictions/model-context-protocol-mcp-40-percent-enterprise-adoption-q3-2026",
+          "snippet": "# Why This Will Happen\nMultiple industry sources predict MCP adoption will surge in 2026. Forrester predicts 30 percent of enterprise app vendors will launch their own MCP servers, creating an open ecosystem where businesses aren't locked into single AI providers. Solutions Review notes surging MCP adoption with cross-agent communication and effective multi-agent systems becoming formalized in corporate AI strategies, with RFPs explicitly requiring MCP compliance.\n\nThe adoption pattern follows s"
+        },
+        {
+          "title": "How MCP became the standard for agentic AI integration | Avaya",
+          "url": "https://www.avaya.com/en/blogs/mcp-standard-for-agentic-ai-integration",
+          "snippet": "# How MCP Became the Standard for Agentic AI Integration\n- MCP reached 97 million monthly SDK downloads in March 2026, up from roughly 2 million at launch. Kubernetes, now considered foundational cloud infrastructure, took close to four years to reach a comparable level of adoption.\n- Every major AI provider, including Anthropic, OpenAI, Google, Microsoft, and AWS, now ships native MCP support.\n- More than 10,000 public MCP servers exist today, up from roughly 1,200 in early 2025, an increase of"
+        },
+        {
+          "title": "The State of Enterprise MCP and AI Agent Governance 2026",
+          "url": "https://mcpmanager.ai/blog/mcp-statistics",
+          "snippet": "# The State of Enterprise MCP and AI Agent Governance 2026\n## Key Findings\n- 83% of businesses plan to roll out agentic AI, but only 24% have safety controls like live tracking and guardrails in place (Cisco AI Readiness Index 2025).\n- Under 1% of companies fully put responsible AI practices into action, leaving 81% in the earliest planning phases (WEF and Accenture, September 2025).\n- Companies with thorough AI oversight policies launch agentic AI almost 4x faster than those still drafting rule"
+        },
+        {
+          "title": "Latest AI Trends 2026: Agents, MCP & SLMs | Lushbinary",
+          "url": "https://lushbinary.com/blog/latest-ai-trends-2026-agentic-mcp-small-models-guide",
+          "snippet": "# Latest AI Trends in 2026: Agents, MCP & the SLM Cost Crash\n## More from the Blog\n### Claude Opus 5 vs Fable 5 vs Sonnet 5: Pick the Right Model and Cut Cost\nThe data backs this up. Per Gartner, roughly80% of enterprise applications shipped or updated in Q1 2026 embed at least one AI agent, up from about 33% in 2024. Yet industry surveys show only around 41% of those agent deployments actually reach production. That gap, between enthusiasm and shipped systems, is where the real 2026 story lives"
+        },
+        {
+          "title": "Top 16 Agentic AI Trends to Watch in 2026",
+          "url": "https://www.firecrawl.dev/blog/agentic-ai-trends#what-about-enterprise-ai-adoption?",
+          "snippet": "# Top 16 Agentic AI Trends to Watch in 2026\n## What are the top 16 agentic AI trends to watch in 2026?\n### 2. MCP servers now ship with skills, and MCP adoption is surging\n- 72% of MCP adopters expect their usage to increase in the next 12 months (34% significantly, 38% slightly)\n- 54% are confident MCP will persist or become an industry standard\n- 40% expect 26 to 50% of their AI tool usage to involve MCP within a year\n- There are now over 17,000 MCP servers publicly listed\n- 70% of MCP consume"
+        },
+        {
+          "title": "Model Context Protocol for Enterprise: 2026 Deployment Guide",
+          "url": "https://www.synvestable.com/model-context-protocol.html",
+          "snippet": "# Model Context Protocol for Enterprises: Implementation Guide\n## Model Context Protocol Enterprise Adoption: Fortune 500 Market Trajectory\nIn under 18 months, the Model Context Protocol went from an Anthropic side project to the de facto standard for AI-to-tool integration. Model Context Protocol enterprise adoption among Fortune 500 companies has accelerated dramatically: as of early 2026, 80% of Fortune 500 companies are deploying active AI agents in production workflows, with 28% having impl"
+        },
+        {
+          "title": "MCP Enterprise Guide 2026: Adoption Tracker, Spec, Security",
+          "url": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies?ref=portkey.ai",
+          "snippet": "# The Complete Guide to Model Context Protocol (MCP): Enterprise Adoption, Market Trends, and Implementation Strategies\n## The Evolution of MCP: A Timeline\n### The Linux Foundation Milestone\nThis move ensures MCP remains vendor-neutral while benefiting from the Linux Foundation's decades of experience stewarding critical open-source infrastructure like Kubernetes, PyTorch, and Node.js.\n\n> \"A year later, it's become the industry standard for connecting AI systems to data and tools, used by develo"
+        }
+      ]
+    },
+    "mcp_ecosystem": {
+      "purpose": "MCP ecosystem updates",
+      "query": "MCP model context protocol ecosystem tools servers 2025 2026 growth",
+      "answer": "The Model Context Protocol (MCP) ecosystem has experienced explosive growth from November 2024 to February 2026, with the number of MCP tools increasing from 5,000 to over 177,000, a 35x increase. Monthly SDK downloads surged from 80,000 to 14 million, and the number of active MCP servers rose from 46 to over 1,500, a 32x increase. The ecosystem has shifted from primarily \"passive\" data-reading tools to \"action\" tools capable of modifying environments, with the share of \"action\" tools in monthly downloads rising from 27% to 65%. The ecosystem now includes 64,935 servers in the official MCP Registry as of November 2026, up from close to 2,000 a year earlier.",
+      "result_count": 8,
+      "snippets": [
+        {
+          "title": "The State of the Model Context Protocol (MCP) Ecosystem: Growth, Security, and Identity Infrastructure",
+          "url": "https://micheallanham.substack.com/p/the-state-of-the-model-context-protocol",
+          "snippet": "# Executive Summary\nThe Model Context Protocol (MCP) ecosystem is currently at a critical inflection point, characterized by explosive growth and a fundamental shift in utility that has outpaced existing security infrastructure. Between November 2024 and February 2026, the tool landscape expanded from 5,000 to over 177,000 tools—a 35x increase—while monthly SDK downloads reached 97 million. This expansion is defined by a transition from “passive” data-reading tools to “action” tools capable of m"
+        },
+        {
+          "title": "MCP Enterprise Guide 2026: Adoption Tracker, Spec, Security",
+          "url": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies",
+          "snippet": "# The Complete Guide to Model Context Protocol (MCP): Enterprise Adoption, Market Trends, and Implementation Strategies\n## Executive Summary (TL;DR)\n- Explosive Growth: Monthly npm downloads of the TypeScript SDK rose from 35.0 million in November 2025 to 295.6 million in October 2026. Python and TypeScript together passed 650 million in the 30 days to mid-November 2026 (see the tracker above)\n- Ecosystem Scale: 64,935 servers in the official MCP Registry as of 15 November 2026, up from close to"
+        },
+        {
+          "title": "MCP Enterprise Guide 2026: Adoption Tracker, Spec, Security",
+          "url": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies?ref=portkey.ai",
+          "snippet": "# The Complete Guide to Model Context Protocol (MCP): Enterprise Adoption, Market Trends, and Implementation Strategies\n## Executive Summary (TL;DR)\n- Explosive Growth: Monthly npm downloads of the TypeScript SDK rose from 35.0 million in November 2025 to 295.6 million in October 2026. Python and TypeScript together passed 650 million in the 30 days to mid-November 2026 (see the tracker above)\n- Ecosystem Scale: 64,935 servers in the official MCP Registry as of 15 November 2026, up from close to"
+        },
+        {
+          "title": "MCP Security Statistics 2026: CVEs, Vulnerabilities & Breach Data",
+          "url": "https://www.practical-devsecops.com/mcp-security-statistics-2026-report",
+          "snippet": "# Key Findings (statistics organized by category)\n## 1. MCP adoption & growth (2025–2026)\n- 97 million+ monthly SDK downloads across Python and TypeScript (Anthropic/modelcontextprotocol.io ecosystem update, December 9, 2025). MCP Lead Core Maintainer David Soria Parra summarized it as “over 97 million monthly SDK downloads, 10,000 active servers, and first-class client support across major AI platforms like ChatGPT, Claude, Cursor, Gemini, Microsoft Copilot, and Visual Studio Code.”\n- 10,000+ a"
+        },
+        {
+          "title": "MCP Ecosystem Hits 5,000 Servers: Model Context Protocol",
+          "url": "https://callsphere.tech/blog/mcp-ecosystem-5000-servers-model-context-protocol-production-guide-2026",
+          "snippet": "Title: MCP Ecosystem Hits 5,000 Servers: Model Context Protocol\nSkip to contentMCP Ecosystem Hits 5,000 Servers: Model Context Protocol. CallSphere - AI agent platform for customer operationsCallSphere. # MCP Ecosystem Hits 5,000 Servers: Model Context Protocol Production Guide 2026. The MCP ecosystem has grown to 5,000+ servers. This production guide covers building MCP servers, enterprise adoption patterns, the 2026 roadmap, and integration best practices. When Anthropic launched the Model Con"
+        },
+        {
+          "title": "What Is MCP (Model Context Protocol)? Complete Guide 2026",
+          "url": "https://atlan.com/know/what-is-model-context-protocol",
+          "snippet": "# What is MCP?\n## Quick facts\n| What it is | Open standard for connecting AI agents to external systems |\n|---|---|\n| Created by | Anthropic (Nov 25, 2024), donated to Linux Foundation (Dec 2025) |\n| Core architecture | Host, Client, and Server layers communicating via JSON-RPC 2.0 |\n| Three primitives | Tools (actions), Resources (data), Prompts (templates) |\n| Adoption | 10,000+ active public servers and 97M+ monthly SDK downloads (Anthropic, Dec 2025); ChatGPT, Cursor, Gemini, Microsoft Copil"
+        },
+        {
+          "title": "MCP (Model Context Protocol) for Enterprise Developers · Complete Guide",
+          "url": "https://www.trantorinc.com/insights/mcp-model-context-protocol-for-enterprise-developers-complete-guide",
+          "snippet": "# MCP (Model Context Protocol) for Enterprise Developers — Complete Guide\n## The Numbers Behind MCP's Rise: Why This Is Not a Passing Trend\nMCP server downloads grew from roughly 100,000 in November 2024 to over 8 million by April 2025, representing an 8,000% surge that signals a fundamental shift in how AI agents communicate. That is not organic growth driven by developer curiosity. That is the signal of cross-industry organizational adoption.\n\nThe provider adoption timeline makes the trajector"
+        },
+        {
+          "title": "Model Context Protocol Details",
+          "url": "https://www.metavert.io/model-context-protocol-vs-mcp",
+          "snippet": "# Model Context Protocol Details\n## Feature Comparison\n| Dimension | Model Context Protocol | MCP (Model Context Protocol) |\n|---|---|---|\n| Adoption Scope | Defines interoperability standard adopted by Anthropic, OpenAI, Google DeepMind, Microsoft | Thousands of MCP servers in production; integrations in Cursor, Windsurf, Replit, Sourcegraph |\n| Async Operations | Tasks primitive spec: create task, publish progress, deliver results with lifecycle management | Production implementations surfacin"
+        }
+      ]
+    },
+    "competitors": {
+      "purpose": "Competitor landscape",
+      "query": "AI tools directory aggregator platform TAAFT toolify futurepedia there is an AI for that traffic",
+      "answer": "The sources indicate that There's An AI For That (TAAFT) is a large task-based index with a very large tool catalog and fast search experience, making it practical for discovery and traffic. It offers a free tier and paid options starting at $49/month, with nofollow backlinks. Toolify is noted for its traffic data, direct followed links, and a paid option at $99. Futurepedia is a curated directory with a higher bar for quality, offering dofollow backlinks from DR 62, but requires payment upfront and has no free submission path.",
+      "result_count": 8,
+      "snippets": [
+        {
+          "title": "Best AI Tool Directories to Submit Your Tool in 2026 — 12 Platforms Compared | AIToolsRecap",
+          "url": "https://aitoolsrecap.com/Blog/best-ai-tool-directories-submit-2026",
+          "snippet": "# Best AI Tool Directories in 2026 — 12 Platforms Compared Honestly\n## The 12 Platforms — Full Comparison Table\n| Directory | DR | Free tier | Paid from | Link type | Review time | Best for |\n| --- | --- | --- | --- | --- | --- | --- |\n| There's An AI For That (TAAFT) | ~72 | Yes | ~$99/mo | Nofollow | 24-48h | Largest AI audience, task-based search |\n| Futurepedia | 62 | No (paid only) | ~$297/yr | Dofollow | 3-7 days | SEO backlinks, curated quality |\n| Toolify | ~65 | Yes | ~$100 express | Do"
+        },
+        {
+          "title": "14 Futurepedia Alternatives (2026): Pricing, DR4 & Links",
+          "url": "https://saascity.io/futurepedia-alternatives",
+          "snippet": "# Futurepedia Alternatives in 2026: 14 AI Tool Directories Checked Live\nalternatives in 2026 are There's An AI For That (DR 78, 55,910 tools searched by task, $49 one-time to list), Future Tools (DR 70, 4,640+ curated tools with AI news, free to submit), and Supertools at The Rundown (1,589 tools beside AI courses, free editorial review).Data-driven rankings: Use RankmyAI (76,000+ tools ranked on traffic, reviews, and funding) to compare tools on hard numbers.Clean paid followed links: For a pai"
+        },
+        {
+          "title": "Futurepedia vs There's An AI For That: Which AI Directory Should You Submit To? | UpStart Quest",
+          "url": "https://www.upstart.quest/en/blog/futurepedia-vs-theresanaiforthat",
+          "snippet": "Title: Futurepedia vs There's An AI For That: Which AI Directory Should You Submit To? | UpStart Quest"
+        },
+        {
+          "title": "AI Tools Directory: 5 Best Sites to Find AI Apps in 2026",
+          "url": "https://aiappspace.com/blogs/ai-tools-directory",
+          "snippet": "AiAppSpace Logo\n\nAiAppSpace Logo\n\n# Best AI Tools Directory to Discover New AI Apps in 2026\n\nLooking for the best AI tools directory in 2026? Compare TAAFT, Futurepedia, Toolify and more by size, curation and best use to find the right AI apps fast.\n\nBest AI Tools Directory to Discover New AI Apps in 2026\n\nThe best AI tools directory depends on how you search. There's An AI For That is the largest task-based index, Futurepedia suits business users who also want training, Toolify is strongest for"
+        },
+        {
+          "title": "Medium",
+          "url": "https://medium.com/@miles_14662/7-best-ai-tools-directories-compared-2026-eaded0b35abb",
+          "snippet": "# 7 Best AI Tools Directories Compared (2026)\n## 1. There’s An AI For That (TAAFT)\nWhat TAAFT does well: volume, SEO, and name recognition. If something exists, it’s probably listed there. What it doesn’t do is help you figure out whether the thing is worth your time.\n\nBest for: Broad discovery when you just need to know if something exists.Pricing: Free (limited) / $49/month for full access.\n\n## 2. Toolify\n\nToolify leans hard into traffic data. You can see monthly visits, growth trends, and rev"
+        },
+        {
+          "title": "2026 Top AI Tool Directory Ranking & Guide - U深搜",
+          "url": "https://unifuncs.com/s/rjMoz7c4",
+          "snippet": "Ranked comparison table by number of tools indexed — Use these confirmed anchor data points, verify each is still current via web search, and find 4 more directories to reach a full top 10, ranked strictly by indexed tool count (correct any ordering mistakes — a site with fewer tools should never rank above one with more):\n\nThere's An AI For That (TAAFT) — ~47,400 tools —\n\nAIxploria — ~27,000 tools —\n\nToolify.ai — ~20,000 tools —\n\nAI Tool Scoop — ~20,000 tools —\n\n statistically tied with Toolify"
+        },
+        {
+          "title": "TalentedAtAI vs Futurepedia vs There's An AI For That: Which AI Directory Should You Actually Use? | TalentedAtAI",
+          "url": "https://talentedatai.com/content/published/best-ai-tools-directory-comparison-2026",
+          "snippet": "> TL;DR: If you want to see everything that exists for a task, There's An AI For That is the biggest and its task-based search is genuinely useful. For discovery paired with learning, Futurepedia adds video reviews and courses. For the deepest filtering across tens of thousands of tools, Toolify has the widest taxonomy. And if you want a small number of tools actually tested and written up honestly, with no sponsored rankings, that is what we built TalentedAtAI to be. The giants win on breadth. "
+        },
+        {
+          "title": "7 Best Futurepedia Alternatives for Finding AI Tools in 2026",
+          "url": "https://www.theailibrary.co/blog/best-futurepedia-alternatives",
+          "snippet": "# 2. There’s An AI For That: Best for Finding AI Tools by Task\n## What Makes There’s An AI For That Useful?\nWhen evaluating any listing, check the provider’s website for current features, pricing, and usage restrictions. A directory entry is a starting point, not a guarantee that a product will meet your requirements.\n\nBest for: People who have a specific task in mind and want to find AI software that can help complete it.\n\n## 3. Toolify: Best for Exploring a Large AI Tools Catalogue\n\nToolify is"
+        }
+      ]
+    },
+    "chinese_market": {
+      "purpose": "Chinese market data",
+      "query": "AI网站流量排名 2026 中国AI工具 DeepSeek 百度AI 访问量",
+      "answer": "According to the sources, in 2026, DeepSeek's website had a monthly visit of 5.41 billion in May, ranking first in China and fifth globally. In October, DeepSeek's website had a monthly visit of 3.73 billion, ranking first among domestic AI websites. Meanwhile, globally, the top three AI websites were chatgpt with 60 billion visits, gemini with 26 billion visits, and claude with 12 billion visits.",
+      "result_count": 8,
+      "snippets": [
+        {
+          "title": "5月DeepSeek网站月访问量突破5亿，百度系全面回暖|百度_新浪科技_新浪网",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-06-08/doc-iniaswmn5418810.shtml",
+          "snippet": "* 新浪首页\n* 新闻\n* 体育\n* 财经\n* 娱乐\n* 科技\n* 博客\n* 图片\n* 专栏\n* 更多\n* 汽车教育时尚女性星座健康\n* 房产历史视频收藏育儿读书\n* 佛学游戏旅游邮箱导航\n* 新浪微博\n* 新浪新闻\n* 新浪财经\n* 新浪体育\n* 新浪众测\n* 新浪博客\n* 新浪视频\n* 新浪游戏\n* 天气通\n新浪科技> 滚动新闻 > 正文\n\n# 5月DeepSeek网站月访问量突破5亿，百度系全面回暖\n\n5月DeepSeek网站月访问量突破5亿，百度系全面回暖\n\n2026年06月08日 16:40 TechWeb\n\n新浪财经APP 缩小字体 放大字体 收藏 微博 微信 分享 \n\n腾讯QQ QQ空间\n\n【TechWeb】6月8日消息，AI产品榜·网站榜(Web)（2026年05月榜）发布。\n\n国内总榜方面，DeepSeek月访问 5.41亿（上个月4.86 亿），环比 +11.22%，排名国内总榜第1、全球总榜第5。紧随其后的是纳米AI搜索（1.98亿）、豆包（1.64亿，+0.46%）、Kimi（4608 万，+5.45%）、千问（4428 万，0.1%）组成的国内第二梯队。\n\n增"
+        },
+        {
+          "title": "白杨SEO：看2026年10月AI网站、AI APP应用、国内主流APP月活量排行榜数据，去哪里做流量好？|app|小红书|短视频|seo|知名企业_网易订阅",
+          "url": "https://www.163.com/dy/article/LC0TED5I0511C9KT.html",
+          "snippet": "大家好，我是白杨SEO，专注SEO十年以上，全网流量实战派，AI搜索优化GEO研究者，企业顾问。\n\n从网站到APP，从搜索到推荐，从打工到自己做，一直都是跟流量、跟获客打交道。不管是做推广还是做运营，我们还都需要分析数据。\n\n常常有群友或加过来微信好友问：\n\n做XXX业务，哪些平台有流量，去哪些平台做好？\n\n做XXX业务，适合做AI搜索优化获客吗？去做哪些AI应用？\n\n网站还值得投入吗？等等。\n\n今天又来分享一下，希望可以给大家一些启发或参考。\n\n一、2026年10月国内AI排行数据分析\n\n1、国内AI网站排行，如图\n\n国内AI网站TOP前几流量分别是：\n\ndeepseek，3.73亿；豆包，1.36亿；百度文心助手六千多万；千问三千万；workbuddy二千四百多万；kimi一千九百多万；元宝九百多万。\n\n电脑网页端的AI网站流量前三就是：deepseek、豆包和百度文心助手。\n\n2、国内AI APP排行，如图\n\n国内AI APP TOP前几流量分别是：\n\n豆包，月活4亿；千问，月活1.6亿；deepseek，月活1.3亿；元宝月活三千八百万；kimi月活不到七百万；文心二百多万。\n"
+        },
+        {
+          "title": "5月DeepSeek网站月访问量突破5亿，百度系全面回暖|字节跳动|百度AI|千问|扣子（Coze）|Kimi_手机新浪网",
+          "url": "https://finance.sina.cn/tech/2026-06-08/detail-iniaswmn5418810.d.html?oid=%E7%9A%87%E5%86%A0%E7%99%BB0%E7%A7%9F%E7%94%A8%EF%BD%9BTelegram%3Ahga158%EF%BD%9Dmvia&vt=4",
+          "snippet": "# 5月DeepSeek网站月访问量突破5亿，百度系全面回暖\n## TechWeb\n关注\n\n【TechWeb】6月8日消息，AI产品榜·网站榜(Web)（2026年05月榜）发布。\n\n国内总榜方面，DeepSeek月访问 5.41亿（上个月4.86 亿），环比 +11.22%，排名国内总榜第1、全球总榜第5。紧随其后的是纳米AI搜索（1.98亿）、豆包（1.64亿，+0.46%）、Kimi（4608 万，+5.45%）、千问（4428 万，0.1%）组成的国内第二梯队。\n\n增速榜方面，国内增速榜第一名是字节的扣子，月访问 773万，环比 +20.84%。紧随其后的是百度系多款产品：百度AI 搜索 3943万、+20.65% 排第二，百度橙篇 778万、+16.01% 排第五，文心一言 +14.53%。百度在搜索、长文创作、对话助手三条线上同时回暖。"
+        },
+        {
+          "title": "deepseek-ai搜索市场 · GitHub",
+          "url": "https://gist.github.com/hqqnb/ad640b3339d6ca16a01d0ad29a457801",
+          "snippet": "全球AI搜索市场已跨越“尝鲜者”阶段，进入大众市场的成熟区间。截至2026年第一季度，中国AI原生APP月活跃用户合计达4.4亿，豆包以3.45亿月活领跑，通义千问1.66亿、DeepSeek 1.27亿紧随其后。全球方面，ChatGPT周活跃用户已接近9亿，正向10亿里程碑迈进。\n\n从市场规模看，全球人工智能搜索引擎市场预计2025年达436.3亿美元，2032年有望增长至1088.8亿美元。与此同时，传统搜索引擎面临显著下滑压力——Gartner预测2026年底传统搜索引擎查询量将下降25%。截至2026年1月，AI原生搜索引擎已占据全球搜索市场约9%的份额。\n\n一个标志性拐点是：2026年6月，全球网站HTTP请求中机器人流量占比已达57.5%，人类流量仅占42.5%，AI爬虫和智能体成为流量主力。这标志着“零点击时代”的全面到来——用户直接在AI回答页完成认知和决策，不再逐一点击链接。\n\n谷歌全球搜索份额逆势微升至90%，日访问量达28亿次，是ChatGPT的15倍、Claude的105倍。美银报告指出，谷歌几十年建立的搜索护城河难以被短期撼动，AI对其而言更多是第二次增长机会"
+        },
+        {
+          "title": "白杨SEO：2026年10月全球与中国AI网站、AI APP应用、国内主流APP月活量排行榜数据分析",
+          "url": "https://zhuanlan.zhihu.com/p/2106040508778812627",
+          "snippet": "# 白杨SEO：2026年10月全球与中国AI网站、AI APP应用、国内主流APP月活量排行榜数据分析\nImage 1\n\nImage 2: ZhiHu logo\n\n关注推荐热榜专栏圈子AI Works Beta故事\n\n​ \n\n直答\n\n切换模式\n\n登录/注册\n\n白杨SEO：2026年10月全球与中国AI网站、AI APP应用、国内主流APP月活量排行榜数据分析\n\n首发于白杨SEO专栏\n\n切换模式\n\nImage 3: 白杨SEO\n\n白杨SEO\n\n​Image 4\n\n教师资格证持证人\n\n收录于 · 白杨SEO专栏\n\n大家好，我是白杨SEO，专注SEO十年以上，全网流量实战派，AI搜索优化GEO研究者，企业顾问。\n\n从网站到APP，从搜索到推荐，从打工到自己做，一直都是跟流量、跟获客打交道。不管是做推广还是做运营，我们还都需要分析数据。\n\n常常有群友或加过来微信好友问：\n\n做XXX业务，哪些平台有流量，去哪些平台做好？\n\n做XXX业务，适合做AI搜索优化获客吗？去做哪些AI应用？\n\n网站还值得投入吗？等等。\n\n白杨SEO这个近五万朋友关注全网流量相关，今天又来分享一下，希望可以给大家一些启发"
+        },
+        {
+          "title": "2026全球AI网站流量榜解读：ChatGPT第一，DeepSeek第四",
+          "url": "https://aizhixuan.vip/articles/ai-website-traffic-ranking",
+          "snippet": "# 流量榜揭示了什么：用户用脚投票的结果\n### 本文目录共 7 个章节\n\nSimilarweb 每月更新的「AI Chatbots & Tools」全球流量榜，统计的是各 AI 产品网页端的访问行为。最新一期榜单中，前五名依次是 ChatGPT、Gemini、Claude、DeepSeek 和 Grok。中国产品表现同样亮眼：DeepSeek 位列第 4，Kimi 第 9，通义千问第 11，Manus 第 14，文心一言第 36。\n\n这份榜单的核心价值在于反映「谁被打开得最多」，而不是「谁最聪明」。它衡量的是大众用户的日常选择，对于决定是否付费订阅的读者来说，是一个值得参考但需要正确理解的信号。\n\n## 前五名用户行为解读：停留时长与跳出率背后的产品逻辑\n\nSimilarweb 提供了三个关键指标：平均停留时长、人均浏览页数和跳出率。它们分别对应「用户打开后待多久」「翻多少页」「多少人一进来就走」。\n\nChatGPT：覆盖面最广的 AI 入口 停留 6 分 35 秒、人均 4.29 页、跳出率 29.51%——三项指标均不突出，但也没有明显短板。作为大多数人接触 AI 的第一站，Ch"
+        },
+        {
+          "title": "Taxi Lai Yuen Loong on Facebook: \"🙏 #阿彌陀佛 🙏 Amitabha 目前 全球 AI 助手 市场没有统一的官方排名， 不同数据机构统计口径（网页访问量 vs. 月活跃用户）差异很大。 综合 2026 年的数据，ChatGPT 仍是…\"",
+          "url": "https://www.facebook.com/groups/1615397799028666/posts/2260897331145373",
+          "snippet": "# Taxi Lai Yuen Loong on Facebook: \"🙏 #阿彌陀佛 🙏 Amitabha 目前 全球 AI 助手 市场没有统一的官方排名， 不同数据机构统计口径（网页访问量 vs. 月活跃用户）差异很大。 综合 2026 年的数据，ChatGPT 仍是…\"\n\n🙏 #阿彌陀佛  \n🙏 Amitabha\n\n目前 全球 AI 助手 市场没有统一的官方排名，\n不同数据机构统计口径（网页访问量 vs. 月活跃用户）差异很大。\n\n综合 2026 年的数据，ChatGPT 仍是全球用户量最大的 AI 助手，\n但 Gemini 和 Claude 正在快速追赶；\n在中国市场，豆包的月活用户数处于领先地位。\n\n以下是基于全球月活数据（Sensor Tower 2026 年 5 月数据）及网页访问数据的主要 AI 助手用户规模：\n\n全球主要 #AI助手 用户规模\n\n#ChatGPT\n\n· 月活跃用户：\n超过 #11亿\n（Sensor Tower 2026年5月数据）。\n· 网页访问量：2026 年 9 月约 59 亿次（Similarweb 数据）。\n\n#Gemini  (Google)"
+        },
+        {
+          "title": "2026年第1周最受喜欢的 AI 网站-流量榜",
+          "url": "https://www.aibase.com/zh/best-ai-tools/all-traffic-in-week-1-2026",
+          "snippet": "AIBASE基地出品 · AIRANK\n\n# 2026年第1周最受喜欢的 AI 网站-流量榜\n\n这份关于AI网站排行榜的报告，展示了2026年第1周（2025-12-29 - 2026-01-04）关于网站流量榜的数据情况。报告基于SimilarWeb提供的流量数据，每周自动更新。\n\nWEB访问量 · 周榜\n\n产品名称\n\n分类\n\n周访问量\n\n10\n\n### ChatGPT\n\n聊天机器人\n\n11.27亿\n\n3.52%\n\n20\n\n### Gemini\n\n个人助理\n\n3.96亿\n\n-2.26%\n\n30\n\n### Canva\n\n图片生成\n\n1.60亿\n\n8.54%\n\n4\n\n### Agentation\n\n开发与工具\n\n1.11亿\n\n0\n\n5\n\n### Qwen3-VL-Embedding\n\n模型\n\n1.11亿\n\n0\n\n6 1\n\n### StoryMem\n\n视频生成\n\n1.11亿\n\n0\n\n7 3\n\n### TeleChat3\n\n模型\n\n1.11亿\n\n0\n\n80\n\n### Grok.com\n\n个人助理\n\n6626.58万\n\n-4.85%\n\n9 2\n\n### Tailor by Threads\n\n团"
+        }
+      ]
+    },
+    "user_behavior": {
+      "purpose": "User behavior patterns",
+      "query": "AI tool usage statistics user behavior popular features coding image generation 2025 2026",
+      "answer": "In 2026, AI tool usage statistics show that 21% of the world's population uses AI tools daily, with 66% using them every few months, according to a KPMG study. The most popular AI tool is ChatGPT, with 1.2 billion monthly active users (MAU) in 2026, followed by Google Gemini with 850 million MAU. AI tools are primarily used for writing and content creation (82%), information search and research (67.5%), and coding and software development (~60%). The global AI image generator market is estimated to be $555.1 million in 2026, with Midjourney leading at 26.8% user preference share.",
+      "result_count": 8,
+      "snippets": [
+        {
+          "title": "AI tool usage 2026: ChatGPT tops 1.2 B MAU",
+          "url": "https://countly.net/most-used-ai-tools-2026-global-rankings-by-monthly-active-us",
+          "snippet": "# What are the most used AI tools in 2026?\n| Rank | AI Tool | MAU (2026) | Primary Use‑Case | Key 2026 Update |\n|---|---|---|---|---|\n| 1 | ChatGPT | 1.2 billion | General‑purpose chat & code assistance | GPT‑4.5 rollout, expanded API |\n| 2 | Google Gemini | 850 million | Search‑integrated assistant | Full integration with Google Search & Workspace |\n| 3 | Microsoft Copilot | 600 million | Productivity & coding aid | Copilot for Teams & Power Platform launch |\n| 4 | Grok 4.5 | 300 million | Imag"
+        },
+        {
+          "title": "AI Tools Statistics 2026: Users, Adoption, Market Share & Trends",
+          "url": "https://www.getpanto.ai/blog/ai-coding-tools-adoption-statistics-by-country",
+          "snippet": "# AI Tools Statistics 2026: Users, Adoption, Market Share & Trends\n## AI Tools Statistics Key Insights & Takeaways\n### 1. AI Tools Statistics: User Statistics\nIn May 2025, OpenAI published its largest-ever analysis of AI usage, examining 1.5 million conversations in collaboration with researchers at Harvard and Duke. It found that 49% of usage is information-seeking, 40% is task completion such as writing or coding, and 11% is exploration and ideation. [...] Stanford’s 2026 AI Index found that g"
+        },
+        {
+          "title": "AI Usage Statistics 2026: Adoption Rates & Trends",
+          "url": "https://sqmagazine.co.uk/ai-usage-statistics",
+          "snippet": "# Most Popular Generative AI Tools by User Adoption\n- ChatGPT tops the list with 55% of users actively using it, making it the most widely adopted generative AI tool.\n- Copy.ai holds second place with 42% user adoption, favored for content and marketing automation.\n- Jasper.ai is used by 36% of respondents, valued for its writing and business content capabilities.\n- Peppertype.ai is chosen by 29%, primarily among users seeking fast content generation tools.\n- Lensa, known for AI-generated avatar"
+        },
+        {
+          "title": "AI Image Generator Usage Statistics (2026) | STARTUP EDITION",
+          "url": "https://blog.mean.ceo/ai-image-generator-usage-statistics",
+          "snippet": "# What Are the Headline AI Image Generator Usage Statistics for 2026?\n- $555.1 MILLION: Grand View Research’s estimate of the global AI image generator market in 2026, up from $474.2 million in 2025.\n  - Founder takeaway: standalone image generation is a modest software category. Most of the money sits in the businesses that use the images, so build on top of the tools rather than against them.\n- $15.18 BILLION: the 2026 estimate from 360iResearch for a market with a near-identical name.\n  - Fou"
+        },
+        {
+          "title": "AI Tool Statistics 2026: Most Popular AI Tools & Trends",
+          "url": "https://www.sitebard.com/ai-tool-statistics",
+          "snippet": "# AI Tool Statistics for Developers\nSoftware development is where AI tool adoption has been most rapid and measurable. Stack Overflow’s 2025 developer survey found that 51% of professional developers use AI tools daily, with 84% using or planning to use them. Sourcegraph data shows 95% of developers use AI to generate or fix code at some point during software development.\n\nGitHub Copilot reached 20 million users by July 2025 and is deployed at 90% of Fortune 100 companies. Nearly 90% of tech wor"
+        },
+        {
+          "title": "350+ Generative AI Statistics [January 2026]",
+          "url": "https://masterofcode.com/blog/generative-ai-statistics",
+          "snippet": "# 350+ Generative AI Statistics on the Fast-Moving Tech Train: Don’t Blink or You’ll Miss It\n## The stats look promising. But how do they apply to your business?\n### Overall Generative AI Usage Statistics:\nAdoption is no longer just a headline; it is a daily habit. Based on Generative AI user statistics 2025, the global daily active user base for the technology ranges between 115M and 180M as of early 2025. So, we aren’t just “trying” it anymore—we are relying on it.\n* Who is using it? Nearly 40"
+        },
+        {
+          "title": "7 Generative AI Coding Statistics and Trends: How Developers Are Using AI in 2026 - Modularis",
+          "url": "https://www.modularis.com/staging/6808/modblog/generative-ai-coding-statistics-trends",
+          "snippet": "# 3. Claude Code is currently the most-used AI coding tool10\nGitHub Copilot was the first AI coding tool to reach mass adoption. Microsoft12 reported that Copilot had more than 20 million users by mid-2025. By early 2026, it had 4.7 million paid subscribers, up about 75% from the previous year.13\n\nBut Copilot is losing ground in daily use. JetBrains found that its active adoption fell from 29% to 21% between 2025 and 2026, even though 79% of developers still recognize the brand.\n\nClaude Code has"
+        },
+        {
+          "title": "AI Coding Tools Statistics 2026: 48+ Data Points | CoderFile",
+          "url": "https://snippetcloud-ai.lovable.app/blog/ai-coding-tools-statistics-2026",
+          "snippet": "# The State of AI Coding Tools in 2026\nThis roundup aggregates 48 verified data points across seven themes — every figure traced to a Tier 1 primary source: Stack Overflow Developer Survey 2025, GitHub Octoverse 2025, Google DORA 2024, JetBrains DevEcosystem 2024, Microsoft Research (arXiv 2302.06590), Snyk, MarketsandMarkets, the U.S. Bureau of Labor Statistics, and official disclosures from Anysphere/Cursor.\n\n## 1. Adoption & Daily Usage\n\nDaily AI tool use is now the median behavior for profes"
+        }
+      ]
+    },
+    "agent_market_size": {
+      "purpose": "Agent market size & growth",
+      "query": "AI agent market size revenue forecast 2025 2026 2030 CAGR growth billion enterprise adoption Gartner",
+      "answer": "The AI agent market size in 2026 is projected to be $10.91 billion, growing from $7.63 billion in 2025, according to multiple sources. Gartner forecasts AI agent software spending to hit $206.5 billion in 2026, a 139% jump from 2025, with the market expected to reach $182.9 billion by 2033. The global AI agents market is expected to reach $50.31 billion by 2030, registering a CAGR of 45.8% from 2025 to 2030. The enterprise-specific segment is expanding even faster than the overall market.",
+      "result_count": 8,
+      "snippets": [
+        {
+          "title": "60+ AI Agent Statistics for 2026: Adoption, ROI & Market Growth",
+          "url": "https://azumo.com/artificial-intelligence/ai-insights/ai-agent-statistics#:~:text=88%25%20of%20organizations%20now%20use,additional%2039%25%20have%20begun%20experimenting.",
+          "snippet": "# AI Agent Market Growth Statistics\n## Total Market Valuation Statistics for AI Agent Technology\n1. The global AI agents market was valued at $7.63 billion in 2025 and is projected to reach $182.97 billion by 2033, growing at a CAGR of 49.6% from 2026 to 2033. - Source\n2. The global AI agents market is expected to reach $50.31 billion by 2030, registering a CAGR of 45.8% from 2025 to 2030, driven by advances in AI, machine learning, and NLP. - Source\n3. The AI agents market is projected to grow "
+        },
+        {
+          "title": "AI Agent Market & Spending 2026: The $206.5 Billion Inflection Point | The Agent Report",
+          "url": "https://www.the-agent-report.com/2026/06/ai-agent-market-spending-2026-gartner",
+          "snippet": "TL;DR: Gartner forecasts AI agent software spending will hit $206.5 billion in 2026 — a 139% jump from 2025 — with total AI spending reaching $2.59 trillion. The AI agents market sits at $10.9–12.1 billion (CAGR ~45–50%), projected to reach $182.9 billion by 2033. Enterprise deployments average 171% ROI, yet only 14–23% of organizations have reached production scale. Big Tech is pouring $650–725 billion into AI infrastructure. This is the year the market stopped asking “Are agents real?” and sta"
+        },
+        {
+          "title": "AI Agent Statistics 2026: Adoption Rates, ROI Data, and Which Industries Are Actually Winning",
+          "url": "https://www.saasultra.com/ai-agent-statistics-adoption-roi-industries",
+          "snippet": "# Key AI Agent Statistics 2026 at a Glance\n|  |  |\n|---|---|\n| Metric | Number |\n| Global AI agents market size (2026) | $10.91 billion |\n| Projected market size by 2030 | $50.31 billion |\n| CAGR 2026–2030 | 45.8% |\n| Enterprise applications with AI agents by end of 2026 | 40% (Gartner) |\n| Enterprises with AI agents in production | 51% |\n| Enterprises that have adopted AI agents in some form | 79% |\n| Enterprises running agents in production (the gap) | 11% (vs 79% that adopted) |\n| Companies p"
+        },
+        {
+          "title": "AI Agents Statistics 2026: Market Size & Adoption",
+          "url": "https://www.getpanto.ai/blog/ai-agents-statistics",
+          "snippet": "# AI Agent Statistics 2026: Market Size & Adoption\n## AI Agents Statistics: Key Insights & Takeaways\n### AI Agents Statistics At A Glance\n|  |  |\n| --- | --- |\n| Metric | Figure |\n| Market size (2025) | $7.84B |\n| Market size (2026) | $11.47B |\n| Projected market size (2030) | $52.62B |\n| CAGR | 46.3% |\n| Enterprise adoption rate | 79% of companies adopting AI agents |\n| Workforce using AI agents | 52% of employees |\n| Orgs with agents in production | 51% |\n| ROI satisfaction rate | 80% report m"
+        },
+        {
+          "title": "AI Agent Market Size Reality Check 2026: How to Read the $7.84B to $52.62B Forecasts | AgentMarketCap",
+          "url": "https://agentmarketcap.ai/blog/2026/04/08/ai-agent-market-size-reality-check-2026",
+          "snippet": "# The 2030 Projections: Three Different Stories, One Common Assumption\nEvery firm is projecting a CAGR between 34% and 50%. The disagreement on final values is largely a product of different start-year estimates and forecast horizons, not fundamentally different views on trajectory.\n\nThe shared assumption underneath all of these models: adoption follows an S-curve, and enterprise AI agent deployment is still in the steep early-majority phase. That's a reasonable assumption. But it's worth examin"
+        },
+        {
+          "title": "AI Agents Statistics: Market Size and Enterprise Adoption Trends",
+          "url": "https://www.cmarix.com/blog/ai-agents-statistics-trends#:~:text=Market%20Trajectory%3A%20The%20global%20AI,of%2046.3%25%20(MarketsandMarkets).",
+          "snippet": "# AI Agent Market Size and Spending Forecast (2025–2030)\n## AI Agent Market Value in 2025–2026\n- Grand View Research values the market at $7.6 billion in 2025 and $10.9 billion in 2026.\n- MarketsandMarkets projects growth from $7.84 billion in 2025 to $52.62 billion by 2030, a 46.3% CAGR (MarketsandMarkets).\n<!--THE END-->\n\nAI agents market size share\n- Roots Analysis sizes the 2026 market at $15 billion and forecasts $221 billion by 2035.\n- Vertical AI agents grow fastest, at a 62.7% CAGR betwe"
+        },
+        {
+          "title": "AI Agent Statistics for Market Size, Adoption, and ROI | Datagrid",
+          "url": "https://www.datagrid.com/blog/ai-agent-statistics#market-growth-statistics",
+          "snippet": "AI agent statistics on market size and enterprise adoption track how fast autonomous, task-completing software is actually scaling inside organizations. The market is forecast to grow from roughly $7.8 billion in 2025 to more than $52 billion by 2030. 40% of respondents from organizations with more than $1 billion in annual revenue now report scaling AI agents, up from 27% the previous year, while the figure for smaller organizations remained at 22%.\n\nThose figures sit next to slower ones. Only "
+        },
+        {
+          "title": "AI Agent Market Size 2026: Spending and Adoption Data",
+          "url": "https://www.deployedlabs.com/blog/ai-agent-market-size-2026-data",
+          "snippet": "* Home\n* Finance Agents IT Agents HR Agents Operations Agents Marketing Agents\n* AI Assessment AI Strategy AI Deployment LLM Consulting\n* Insights\n* About\n* Contact\nGet in Touch\n\n### AI Agent Market Size 2026: Spending, Adoption and Growth Data\n\nJC Christian\n\nJC Christian\n\nPresident\n\nOffice where holographic AI assistant figures work alongside people at desks\n\nShort answer: The AI agent market is one of the fastest-growing parts of AI spending. Gartner's September 2026 forecast puts worldwide sp"
+        }
+      ]
+    },
+    "agent_frameworks": {
+      "purpose": "Agent framework ecosystem",
+      "query": "AI agent framework comparison 2026 LangChain CrewAI AutoGen OpenAI Agents SDK Google ADK Claude Agent SDK",
+      "answer": "According to the sources, the most popular AI agent framework in terms of GitHub stars and PyPI downloads is LangChain with 149K stars and 170.5M downloads. CrewAI has 60K stars and 2.4M downloads, making it a strong contender. For multi-agent orchestration, CrewAI is recommended for its role-based design, while LangGraph is noted for its graph visualization and time-travel debugging. For single-agent systems, the vendor SDKs like the OpenAI Agents SDK and Anthropic's Claude Agent SDK are often faster for production. The decision to use a framework versus a vendor SDK largely depends on the need for multi-agent coordination or complex control flow.",
+      "result_count": 8,
+      "snippets": [
+        {
+          "title": "Best AI Agent Frameworks 2026: 12 Compared (Nov Update)",
+          "url": "https://www.betterclaw.io/blog/ai-agent-frameworks",
+          "snippet": "# Which framework is most popular?\nStars show attention. Downloads show use, though they also count CI runs and installs pulled in as dependencies, so treat them as footprint rather than number of teams.\n| Framework | GitHub stars (Nov 2) | PyPI downloads, last month |\n|---|---|---|\n| LangChain | 149K | 170.5M |\n| LangGraph | 44K | 44.8M |\n| Strands | 9K | 37.1M |\n| Claude Agent SDK | 8K | 29.8M |\n| OpenAI Agents SDK | 30K | 12.4M |\n| Google ADK | 22K | 10.1M |\n| LlamaIndex (core) | 53K | 6.6M |"
+        },
+        {
+          "title": "Best Multi-Agent Frameworks in 2026",
+          "url": "https://gurusup.com/blog/best-multi-agent-frameworks-2026",
+          "snippet": "# Best Multi-Agent Frameworks in 2026: LangGraph, CrewAI, OpenAI SDK and Google ADK\n## Comparison Matrix\n- Orchestration model — LangGraph: directed graph with conditional edges. CrewAI: role-based crews with process types. OpenAI SDK: explicit handoffs. AutoGen/AG2: conversational GroupChat. Google ADK: hierarchical agent tree. Claude SDK: tool-use chain with sub-agents.\n- State persistence — LangGraph: built-in checkpointing with time travel. OpenAI SDK: context variables (ephemeral by default"
+        },
+        {
+          "title": "AI Agent Frameworks 2026 | OpenAI, Claude, Google, LangChain | p0stman",
+          "url": "https://p0stman.com/ai-agent-frameworks",
+          "snippet": "# AI Agent Frameworks 2026: Build AI Agents the Right Way\n## The Agent Framework Explosion\nMeanwhile, open source options like LangChain, LangGraph, AutoGen, and CrewAI continue to evolve. Gartner predicts 40% of enterprise applications will embed AI agents by end of 2026.\n\nThe challenge now isn't whether to build agents — it's choosing the right framework for your needs.\n\n## Framework Comparison\n\n### OpenAI Agents SDK\n\nOpenAI\n\nModels: GPT-4, GPT-4o\n\nStrengths: Function calling, Assistant API, s"
+        },
+        {
+          "title": "Comparing AI Agent Frameworks 2026: LangChain vs AutoGen | AI Agents Plus",
+          "url": "https://www.ai-agentsplus.com/blog/ai-agent-frameworks-comparison-2026",
+          "snippet": "# Comparing AI Agent Frameworks 2026: LangChain vs. AutoGen vs. CrewAI vs. Custom Solutions\n## The landscape changed in 2026\nThe vendor SDKs grew up. The OpenAI Agents SDK and Anthropic's Claude Agent SDK now ship tool use, memory, and tracing without any framework abstraction layer. According to Splunk's 2026 framework comparison, the decision increasingly hinges on the operational characteristics of the orchestration engine — durable execution, state management, and visibility — not on which l"
+        },
+        {
+          "title": "Choosing an agent framework in 2026: LangGraph, CrewAI…",
+          "url": "https://www.speakeasy.com/blog/ai-agent-framework-comparison#agent-capabilities",
+          "snippet": "# Choosing an agent framework in 2026: LangGraph, CrewAI, PydanticAI, Google ADK, Claude Agent SDK, and more\n## Do you need a framework?\nDurability and approvals no longer require a heavy framework, though. AI SDK 7 adds agent-level tool approvals and durable agents through `WorkflowAgent`, and the OpenAI Agents SDK has built-in human-in-the-loop, sessions, and tracing, plus durable execution through Temporal.\n\n## The ecosystem at a glance\n\nThe ten options compared in this guide fall into two ca"
+        },
+        {
+          "title": "Top AI Agent Frameworks for 2026: A Practical Comparison",
+          "url": "https://blog.redlinesoft.net/posts/top-ai-agent-frameworks-2026",
+          "snippet": "# Top AI Agent Frameworks for 2026: A Practical Comparison\n## 5. How to Actually Choose (Decision Framework)\n1. Starting fresh? LangGraph — the patterns transfer everywhere and it’s the production standard \\\\.\n2. Fastest path to a working prototype? OpenAI Agents SDK or CrewAI — both get agents running quickly, with CrewAI having the lowest barrier to entry \\\\.\n3. Complex branching workflows with human-in-the-loop approvals? LangGraph — deterministic transitions plus checkpointing \\.\n4. Enterpri"
+        },
+        {
+          "title": "AI Agent Frameworks in Mid-2026: The Complete Landscape — LangGraph, OpenAI SDK, CrewAI, AutoGen, and Everything In Between | The Agent Report",
+          "url": "https://the-agent-report.com/2026/07/ai-agent-frameworks-comparison-2026-langgraph-crewai-autogen",
+          "snippet": "# Decision Guide: Which Framework Should You Use?\nThe answer depends on four variables: your team’s language, your use case’s complexity, your model ecosystem, and your production requirements. Here is the decision matrix:\n| Your Profile | Recommended Framework | Why |\n| --- | --- | --- |\n| Google Cloud, Gemini models, multimodal agents | Google ADK | Gemini-native, A2A protocol, multimodal, Vertex AI integration |\n| AWS, Bedrock | Strands Agents | First-class Bedrock, multi-provider flexibility"
+        },
+        {
+          "title": "Les Frameworks d’Agents IA à la Mi-2026 : Panorama Complet — LangGraph, SDK OpenAI, CrewAI, AutoGen et Tous les Autres | The Agent Report",
+          "url": "https://the-agent-report.com/fr/2026/07/ai-agent-frameworks-comparison-2026-langgraph-crewai-autogen",
+          "snippet": "# Analyse approfondie des frameworks\n## Google ADK — L’écosystème Gemini\n(Source : GuruSup — Section Google ADK)\n\nLe framework est le plus récent de cette comparaison, et son écosystème est encore en maturation — moins de tutoriels tiers, d’intégrations et d’études de cas de production par rapport à LangGraph ou CrewAI. Il est idéal pour les équipes natives Google Cloud, les entreprises ayant besoin d’infrastructure gérée et les systèmes d’agents multimodaux. [...] \n# Guide de décision : quel fr"
+        }
+      ]
+    },
+    "agent_marketplaces": {
+      "purpose": "Agent marketplace landscape",
+      "query": "AI agent marketplace directory Claude Marketplace GPT Store MCP marketplace agent store skills registry 2026",
+      "answer": "The sources indicate that in 2026, there are distinct marketplaces for different types of AI products. For AI agents, the main stores are AWS, Google Cloud, Microsoft, and Salesforce AgentExchange. For skills, the prominent marketplaces are Claude Marketplace, Agensi, and MCP Market. MCP servers can be found in the Official MCP Registry and Glama. Templates are available in n8n, Make, and Neura Market. The sources also mention that the Claude Marketplace lists 342 plugins and the Official MCP Registry has 112,465 servers. For a comprehensive directory, DartzDabz tracks 2,249 tools.",
+      "result_count": 8,
+      "snippets": [
+        {
+          "title": "AI Marketplaces Compared: Agents, Skills, MCP and Templates",
+          "url": "https://dartzdabz.com/marketplaces",
+          "snippet": "# AI marketplaces: agents, skills, MCP servers and templates\n## Is there one marketplace for AI agents, skills and MCP servers?\nNo. Each kind of AI product has its own stores. Agents sell in cloud marketplaces such as AWS and Salesforce AgentExchange, skills in Claude Marketplace, Agensi and MCP Market, MCP servers in registries such as the Official MCP Registry and Glama, and templates in n8n, Make and Neura Market. None of them searches the others. This hub sends you to the right comparison pa"
+        },
+        {
+          "title": "Best AI Agent Marketplaces (2026)",
+          "url": "https://agentpedia.codes/blog/best-ai-agent-marketplaces-2026",
+          "snippet": "# What an Agent Marketplace Is\n- Procurement catalogs (AWS Marketplace, Google Cloud Marketplace). You buy agents and tools through your cloud account. The value is billing, private offers and paperwork, not discovery.\n- Ecosystem stores (Salesforce AgentExchange, Microsoft Agent Store, ServiceNow Store, Claude Marketplace, ChatGPT Plugin Directory). The shelf lives inside a product you already use, so agents arrive wired to that product.\n- Community libraries (Relevance AI Marketplace). You clo"
+        },
+        {
+          "title": "AI Agent Marketplaces 2026: Discovery and Distribution",
+          "url": "https://www.digitalapplied.com/blog/ai-agent-marketplaces-2026-discovery-distribution",
+          "snippet": "# AI Agent Marketplaces 2026: Discovery and Distribution\n## Key Takeaways\nPricing Models Diverge Sharply: GPT Store pays revenue share on usage, Claude Skills is currently free distribution, Replit runs a direct-sale model, and Cloudflare bills on inference. The pricing model determines the business model.\n\nReview Rules Differ by Platform: Claude Skills and GPT Store have editorial review processes, MCP Hubs are community-run with no central gatekeeper, and Hugging Face Spaces publishes instantl"
+        },
+        {
+          "title": "Medium",
+          "url": "https://medium.com/@widyabayuwicaksono/best-claude-skills-marketplaces-and-mcp-directories-2026-b529a05a1aa7",
+          "snippet": "# Best Claude Skills Marketplaces and MCP Directories (2026)\n## The short answer\n- Toolfolio: best for a curated shortlist, with design skills and tools next to it (335 MCP servers, plus skills).\n- Official MCP Registry: best for checking a server is real and finding its latest version (grows daily, with a public API).\n- Claude Marketplace: best for official connectors for Claude and plugins for Claude Code (hand-picked partners).\n- OpenAI plugin directory: best for plugins for ChatGPT and Codex"
+        },
+        {
+          "title": "Best AI skill marketplaces and alternatives (2026) | Skillyo",
+          "url": "https://skillyo.ai/learn/best-ai-skill-marketplaces-compared",
+          "snippet": "# The official stores inside ChatGPT and Claude\n## OpenAI Plugin Directory\nWhat changes for custom GPTs: OpenAI retires custom GPTs on December 11, 2026 (February 11, 2027 for Enterprise workspaces with an approved deferral). A migrated GPT becomes a private plugin, and listing it publicly takes a separate submission and review. Our guide to the retirement covers what to do before then.\n\n### Claude Marketplace\n\nWhat it is: Anthropic's directory, opened in September 2026 with more than 2,000 conn"
+        },
+        {
+          "title": "Agent Distribution Wars 2026: GPT Store vs Claude Marketplace vs GitHub MCP | AgentMarketCap",
+          "url": "https://agentmarketcap.ai/blog/2026/04/07/agent-distribution-wars-openai-gpt-store-anthropic-plugins-github-marketplace",
+          "snippet": "As of Q1 2026, the battle lines are clear: OpenAI's GPT Store is the incumbent consumer play, Anthropic's Claude Marketplace is the aggressive enterprise challenger with a zero-commission model, and GitHub's MCP Registry is the developer-native dark horse betting that open standards beat walled gardens every time. The agentic AI market is already projected to hit $10.8 billion in 2026 and expand to nearly $200 billion by 2034 — but the critical question isn't who builds the best agents. It's who"
+        },
+        {
+          "title": "Best AI Agent Marketplaces 2026: Where to Sell Agents",
+          "url": "https://alatirok.com/best-ai-agent-marketplaces-2026",
+          "snippet": "# What are the best AI agent marketplaces 2026 for publishing and selling?\nThe best AI agent marketplaces 2026 split cleanly into two groups, and which one you pick depends entirely on who your buyer is. For selling to enterprises with real budgets, list on Salesforce AgentExchange, Google Gemini Enterprise, Microsoft Marketplace / Windows Agent Store, or AWS Marketplace — they bundle your agent into billing relationships the buyer already has. For developer reach and self-serve adoption, publis"
+        },
+        {
+          "title": "7 AI Agent Skills Marketplaces in 2026 (Compared) | Agensi",
+          "url": "https://www.agensi.io/learn/best-ai-agent-skills-marketplaces-2026",
+          "snippet": "# 7 AI Agent Skills Marketplaces in 2026 (Compared)\n## The current marketplace landscape\nLobeHub, 169K+ skills aggregated alongside LobeHub's broader AI tooling. LobeHub-focused ecosystem, so skills work best if you're already in that stack. Web UI is polished, developer experience is good.\n\nClaudeSkills.info, 658+ free skills, community-contributed. No paid tier, no subscriptions. Includes official Anthropic skills (PDF, DOCX, XLSX, frontend design, MCP builder) plus community submissions. Good"
+        }
+      ]
+    },
+    "agent_competitors": {
+      "purpose": "AISTORE competitor tracking",
+      "query": "AI tools directory TAAFT Toolify Futurepedia aiagentsdirectory mcp.so agent store marketplace traffic revenue 2026",
+      "answer": "The sources provide details on various AI tool directories, including TAAFT, Futurepedia, Toolify, and MCP.so. TAAFT is noted for its large audience and task-based search, with options for free and paid submissions. Futurepedia requires upfront payment and offers high-quality curated listings. Toolify has a large catalog and provides traffic data, but its pay-to-rank model can skew results. MCP.so is part of a larger set of MCP directories with significant traffic, though specific details on its revenue or traffic ranking for 2026 are not provided. The sources do not give specific revenue figures for these directories in 2026.",
+      "result_count": 8,
+      "snippets": [
+        {
+          "title": "Best AI Tool Directories to Submit Your Tool in 2026 — 12 Platforms Compared | AIToolsRecap",
+          "url": "https://aitoolsrecap.com/Blog/best-ai-tool-directories-submit-2026",
+          "snippet": "# Best AI Tool Directories in 2026 — 12 Platforms Compared Honestly\n## The 12 Platforms — Full Comparison Table\n| Directory | DR | Free tier | Paid from | Link type | Review time | Best for |\n| --- | --- | --- | --- | --- | --- | --- |\n| There's An AI For That (TAAFT) | ~72 | Yes | ~$99/mo | Nofollow | 24-48h | Largest AI audience, task-based search |\n| Futurepedia | 62 | No (paid only) | ~$297/yr | Dofollow | 3-7 days | SEO backlinks, curated quality |\n| Toolify | ~65 | Yes | ~$100 express | Do"
+        },
+        {
+          "title": "Top 10 AI Tools Directories in 2026: Ranked by Quality, Depth, and Discovery Value | AIToolsRecap",
+          "url": "https://aitoolsrecap.com/Blog/top-10-ai-tools-directories-2026",
+          "snippet": "UPDATED 11 NOVEMBER 2026 Our own figures refreshed — 1,500+ tools, 300+ comparisons, Domain Rating 45, 500 to 800+ Google clicks a day through November 2026. Rankings for the other nine directories unchanged since the August review. QUICK ANSWER — TOP 10 AI TOOLS DIRECTORIES 2026 ● #1 There's An AI For That — 12,000+ manually vetted tools, task-based search, largest standalone index ● #2 Futurepedia — 5,000+ curated tools + education platform (courses, tutorials), best for learners ● #3 Toolify "
+        },
+        {
+          "title": "AI tool directories: where to submit your AI tool in 2026 (free and paid) - DEV Community",
+          "url": "https://dev.to/tombakerbuilds/ai-tool-directories-where-to-submit-your-ai-tool-in-2026-free-and-paid-2kdn",
+          "snippet": "# The main AI tools directories in 2026\n## There's An AI For That (TAAFT)\nBest for: maximum reach in a single listing, if you have the budget.\n\nTAAFT is one of the best-known AI tools directories. Its submission page claims 4.8M+ monthly visitors and a 1.8M+ subscriber newsletter (its own figures).\n- Low-traffic listing: a $49 one-time review fee, a permanent listing and what it calls 20 to 100 estimated clicks, plus a $100 pay-per-click ad credit.\n- Launch: $437 one-time, with a guaranteed news"
+        },
+        {
+          "title": "Medium",
+          "url": "https://medium.com/@miles_14662/7-best-ai-tools-directories-compared-2026-eaded0b35abb",
+          "snippet": "# 7 Best AI Tools Directories Compared (2026)\n## 1. There’s An AI For That (TAAFT)\nWhat TAAFT does well: volume, SEO, and name recognition. If something exists, it’s probably listed there. What it doesn’t do is help you figure out whether the thing is worth your time.\n\nBest for: Broad discovery when you just need to know if something exists.Pricing: Free (limited) / $49/month for full access.\n\n## 2. Toolify\n\nToolify leans hard into traffic data. You can see monthly visits, growth trends, and rev"
+        },
+        {
+          "title": "Submit AI Tool: 152 AI Directories Ranked by Traffic (2026)",
+          "url": "https://www.agentlaun.ch/blogs/where-to-submit-your-ai-tool",
+          "snippet": "# Where to submit your AI tool: 152 AI directories ranked by traffic\nBy Pruthvi RajSeptember 26, 2026Updated November 2, 2026\n\nSubmit your AI tool to There's An AI For That first. It costs $49, and with 5.1 million visits a month it gets more traffic than the next five AI directories put together. Then submit to the big free ones: Future Tools, Artificin, AI Valley and AI Tools Directory for AI tools, or MCP Market, Smithery, MCP.so and Glama if you've built an MCP server. After that, add the sm"
+        },
+        {
+          "title": "The 10 Best AI Agents Directory Platforms for 2026",
+          "url": "https://submitmysaas.com/blog/ai-agents-directory",
+          "snippet": "# The 10 Best AI Agents Directory Platforms for 2026\n## Top 10 AI Agents Directories, Quick Comparison\n| Platform | Core features ✨ | Quality / Trust ★ | Value & Pricing 💰 | Target audience 👥 | Standout USP 🏆 |\n|---|---|---|---|---|---|\n| TopAI.tools | Large agent listings, daily updates, cross-category browsing ✨ | ★★★ | 💰 Free; high breadth, light vetting | 👥 Explorers & discovery hunters | 🏆 Fast access to many lesser-known agents |\n| Toolify.ai | Growth lists, trend surfacing, community subm"
+        },
+        {
+          "title": "7 Best AI Tool Directories in 2026 (Curated and Ranked) | Our Code World",
+          "url": "https://ourcodeworld.com/articles/read/4155/7-best-ai-tool-directories-in-2026-curated-and-ranked",
+          "snippet": "# The 7 Best AI Tool Directories\n## 3. Futurepedia\nFor users who value guidance alongside discovery, Futurepedia provides a more structured experience than most directories.\n\n### 4. There's An AI For That\n\nThere's An AI For That, commonly known as TAAFT, is the largest AI tools directory on the web by catalog size and one of the most widely recognized platforms in the space.\n\nThe platform has indexed over 47,000 AI tools across more than 11,000 real-world tasks and over 5,000 job categories. TAA"
+        },
+        {
+          "title": "The Best 477 AI Tools Directory AI Tools - Toolify",
+          "url": "https://toolify.ai/category/ai-tools-directory",
+          "snippet": "Toolify logo\n\nThe Latest AIs, every day\n\nAIs with the most favorites on Toolify\n\nAIs with the highest website traffic (monthly visits)\n\nAI Tools by Apps\n\nDiscover the Discord of AI\n\nAI Tools by browser extensions\n\nGPTs from GPT Store\n\nDiscover The Best Model For AI\n\nTop AI lists by month and monthly visits.\n\nTop AI lists by category and monthly visits.\n\nTop AI lists by region and monthly visits.\n\nTop AI lists by source and monthly visits.\n\nTop AI lists by revenue and real traffic.\n\n# Best 477 AI"
+        }
+      ]
+    },
+    "agent_trends": {
+      "purpose": "Agentic AI trends",
+      "query": "agentic AI trends 2026 MCP protocol A2A agent-to-agent multi-agent enterprise production deployment",
+      "answer": "In 2026, agentic AI trends show multi-agent systems becoming the standard, with the Model Context Protocol (MCP) and Agent2Agent (A2A) protocols forming the backbone of enterprise AI agent deployments. MCP connects agents to tools and data, while A2A connects independent agents to each other, both governed by the Linux Foundation's AAIF. Enterprises implementing production-grade orchestration report significant operational cost reductions and faster decision cycles. The two-protocol stack is the default for 2026, with MCP seeing 97 million monthly SDK downloads and A2A supporting over 150 organizations in production deployments. Multi-agent collaboration (MAS) is also mainstream, with 90.2% of complex tasks seeing a 15× completion improvement under multi-agent orchestration.",
+      "result_count": 8,
+      "snippets": [
+        {
+          "title": "Multi-Agent Orchestration: Enterprise GenAI Architecture 2026",
+          "url": "https://www.innoflexion.com/blog/multi-agent-orchestration-enterprise-genai-2026",
+          "snippet": "# Multi-Agent Orchestration: The Infrastructure Architecture Redefining Enterprise GenAI\n## Production ROI: What the Data Shows for 2026 Deployments\nMulti-agent orchestration is the coordination layer that manages a network of specialized AI agents — routing tasks, maintaining shared context, resolving conflicts, and enforcing governance guardrails across distributed agentic systems. Unlike single-model deployments, orchestrated multi-agent systems decompose complex enterprise workflows into sub"
+        },
+        {
+          "title": "Agent2Agent vs MCP: 2 Protocols Your 2026 Stack Needs",
+          "url": "https://beam.ai/agentic-insights/agent2agent-vs-mcp-2026-ai-agent-stack",
+          "snippet": "# Agent2Agent vs MCP: The 2 Protocols Your 2026 AI Agent Stack Actually Runs On\n## AI Agents\n##### Category\n\n##### Share the article\n\nConnecting an agent to a tool is a solved problem. Connecting an agent to another agent, built by a different vendor on a different model, was not solved until this year. Two protocols now split that work: the Model Context Protocol (MCP), which Anthropic released in November 2024 to standardize how an agent reaches tools and data, and Agent2Agent (A2A), which Goo"
+        },
+        {
+          "title": "Top 16 Agentic AI Trends to Watch in 2026",
+          "url": "https://www.firecrawl.dev/blog/agentic-ai-trends#what-about-enterprise-ai-adoption?",
+          "snippet": "# Top 16 Agentic AI Trends to Watch in 2026\n## What are the top 16 agentic AI trends to watch in 2026?\n### 3. Multi-agent systems are becoming the standard\nAt Firecrawl we're huge fans of this pattern: almost everyone on our team, technical and non-technical, runs an army of agents, as Noaa from our team shared:\n\nThere's also a protocol layer forming here that isn't only MCP. The Agent2Agent (A2A) protocol is emerging specifically for cross-organizational coordination: your agent talking to a pa"
+        },
+        {
+          "title": "MCP vs A2A: The Two-Protocol Stack Powering Enterprise AI Agents | Gain America",
+          "url": "https://gainam.com/insights/mcp-vs-a2a-protocols",
+          "snippet": "Agentic Deployment\n\n# MCP vs A2A: The Two-Protocol Stack Powering Enterprise AI Agents\n\nMCP vs A2A explained: MCP connects agents to tools (vertical), A2A connects agents to each other (horizontal). Why both are the default enterprise agent stack.\n\n> MCP is the vertical protocol that connects a single AI agent to tools and data; A2A is the horizontal protocol that connects independent agents to each other — and together they form the default enterprise agent stack of 2026. [...] \n## Why is the t"
+        },
+        {
+          "title": "AI Agents in 2026: 7 Trends, 79% Enterprise Adoption, and the Production-Grade Playbook",
+          "url": "https://www.boaoai.cn/en/blog/2026-06-07-ai-agent-2026-trends-and-enterprise-adoption",
+          "snippet": "# AI Agents in 2026: 7 Trends, 79% Enterprise Adoption, and the Production-Grade Playbook\n## 2. The 7 Core Trends of AI Agents in 2026\n### Trend 1: From “Chat Engine” to “Digital Workforce”\nIf 2023 was the Cambrian explosion of LLMs, 2026 is when AI Agents undergo a silent but profound technical leap—from “talks well” conversational engines to “delivers work” digital labor. CB Insights’ 69-page AI Agent Bible report makes the inflection point explicit: enterprise AI Agents have moved beyond the "
+        },
+        {
+          "title": "Agentic AI Trends 2026: 10 Shifts From Pilot to Production",
+          "url": "https://kanerika.com/blogs/agentic-ai-trends",
+          "snippet": "# Agentic AI Trends 2026: 10 Shifts From Pilot to Production\n## The 10 Agentic AI Trends for 2026\n### 4. MCP and A2A Make Agents Interoperable\nAgents are only useful when they can reach tools, data and other agents. Two open protocols now handle these links, and both moved under neutral governance within six months of each other during 2025.\n\nThe Model Context Protocol (MCP), created by Anthropic, standardizes how an agent connects to tools and data sources. Agent2Agent (A2A) standardizes how on"
+        },
+        {
+          "title": "The State of Agentic AI Standards in 2026: MCP, A2A, WebMCP, OSI, and the Protocol Stack Taking Shape - DEV Community",
+          "url": "https://dev.to/alexmercedcoder/the-state-of-agentic-ai-standards-in-2026-mcp-a2a-webmcp-osi-and-the-protocol-stack-taking-3o2l",
+          "snippet": "# Three Years in Fast Forward: How We Got Here\nEarly 2026: the shipping phase. The OSI specification goes live under Apache 2.0 in January with a public repository and working group. Google ships the WebMCP preview in Chrome Canary in February, developed with Microsoft on a W3C track, extending the stack to the browser. Enterprise supporters of the layered stack pass the hundred mark.\n\nApril to June 2026: the maturity markers. A2A reaches version 1.0 with signed Agent Cards, 150-plus production "
+        },
+        {
+          "title": "Medium",
+          "url": "https://medium.com/%40fahey_james/the-5-biggest-breakthroughs-shaping-agentic-ai-in-2026-8f690b6c5d45",
+          "snippet": "# The 5 Biggest Breakthroughs Shaping Agentic AI in 2026\n## Protocol Standardization: MCP (Anthropic) + A2A (Google) — The “HTTP for Agents”\n- MCP (Model Context Protocol): Anthropic’s open standard (launched late 2024) for secure, structured connections between AI models and external systems (tools, databases, APIs, content repos). It acts like a universal toolbelt with discovery and two-way communication.\n- A2A (Agent-to-Agent) Protocol: Google’s complementary standard for agents to discover e"
+        }
+      ]
+    },
+    "agent_china": {
+      "purpose": "China agent market",
+      "query": "AI Agent市场 中国 智能体平台 2026 Coze 扣子 元器 Manus 竞争格局 市场规模",
+      "answer": "According to the sources, the 2026 Chinese market for enterprise-level AI Agent platforms is dominated by five major players: 悟空 by Alibaba, Coze by ByteDance, 元器 by Tencent, 千帆 by Baidu, and AgentArts by Huawei. The market is projected to reach 449 billion yuan, with B-end enterprise organizations being the primary focus. Manus, another key player, has seen significant growth, with its annual recurring revenue (ARR) increasing from 1 billion USD in December 2025 to 4-5 billion USD by June 2026. The market is characterized by intense competition among large tech companies, with each platform having distinct strengths and positioning strategies.",
+      "result_count": 8,
+      "snippets": [
+        {
+          "title": "押注Agent，大厂的AI中场战事-36氪",
+          "url": "https://m.36kr.com/p/3343147166197248",
+          "snippet": "# 押注Agent，大厂的AI中场战事\n## 1、Manus，国内海外市场两重天\n国际数据公司（IDC）预测，国内人工智能市场规模在2026年将达到264.4亿美元，相比2021年增长约为17.9%。而全球人工智能市场规模在2026 年预计增至 3014.3亿美元，国内约占全球总规模十一分之一。Manus团队把经营中心放在海外市场，却对偌大的国内市场不管不问，似乎是个不够理性的选择。\n\n但这种表现的最大原因，也许是作为一家初创公司，Manus不愿对上国内AI 大厂。\n\nManus没有自研大模型，成本偏高，其产品定价受到了大模型厂商的限制，价格迟迟降不下来，没法与国内大厂的免费AI 智能体竞争。\n\n而在国内，大厂早就在Manus名声打响之际，开始疯狂布局。\n\nImage 3\n\n## 2、扣子空间引领AI办公新浪潮\n\n4月18日，字节跳动推出的AI智能体产品扣子空间（Coze）一开启内测就引发轰动。\n\n大量热情用户瞬间挤爆服务器，邀请码一码难求，完美复刻了Manus的火爆场景。这款产品的成功印证了市场对解决具体工作场景需求的AI智能体的强烈渴求。\n\n扣子空间能写报告、查资料、排版PPT， "
+        },
+        {
+          "title": "Manus获5亿美元融资，估值40亿：AI Agent独立生存战 | 智脑时代 ZGEO",
+          "url": "https://www.zgeo.com.cn/news/manus-ai-agent-funding-valuation-tencent",
+          "snippet": "# Manus 5亿美元融资与40亿美元估值：AI Agent 独立生存战与腾讯生态博弈\n## 📊 核心实体与商业数据\n| 实体类型 | 具体信息 |\n|---|---|\n| 公司名称 | Manus（母公司：蝴蝶效应） |\n| 创始人 | 肖弘 |\n| 融资金额 | 超5亿美元 |\n| 领投方 | 博裕投资、IDG资本 |\n| 跟投方 | 腾讯、红杉中国、真格基金 |\n| 对应估值 | 约40亿美元 |\n| 核心产品 | Manus 2.0、Cue、Manus Studio |\n| 核心技术 | 自研Cascade框架（替代底层Agent执行框架） |\n| 关键数据 | ARR从1亿美元（2025年12月）增至4-5亿美元（2026年6月）；毛利率约50%；单任务Claude API成本约2美元；Cascade降低运行成本32% |\n| 竞争格局 | 腾讯WorkBuddy月访问量超2000万；Meta Muse下载量超500万 |\n| 市场规模 | 2026年国内企业级AI Agent市场预计449亿元 |\n| 原发布时间 | 2026-10-10 | [...] \n\n## 💡 业"
+        },
+        {
+          "title": "2026年国产企业级AI Agent平台五强横向对比：悟空、扣子、元器、千帆、AgentArts选型指南 翰林信息",
+          "url": "https://www.hlxxi.com/ai-roi-selection/china-enterprise-agent-platform-comparison-selection-2026",
+          "snippet": "📌 核心要点\n\n五强格局成型，企业选型进入深水区 2026年上半年，中国企业级AI Agent市场从\"百舸争流\"快速走向\"五强割据\"。7月初，阿里巴巴宣布整合QoderWork、悟空、MuleRun三款Agent产品，由钉钉新CEO陈宇森统一负责，标志着阿里在AI to B战略上从多点试探转向重点突破。与此同时，字节跳动的扣子（Coze）、腾讯元器、百度千帆AppBuilder、华为AgentArts均在加…\n\n## 五强格局成型，企业选型进入深水区\n\n2026年上半年，中国企业级AI Agent市场从”百舸争流”快速走向”五强割据”。7月初，阿里巴巴宣布整合QoderWork、悟空、MuleRun三款Agent产品，由钉钉新CEO陈宇森统一负责，标志着阿里在AI to B战略上从多点试探转向重点突破。与此同时，字节跳动的扣子（Coze）、腾讯元器、百度千帆AppBuilder、华为AgentArts均在加速迭代，企业级AI Agent的”选型窗口期”正在收窄。\n\n对于长沙及中部地区的中小企业来说，面对五家巨头各不相同的产品定位、定价模式和技术路线，如何做出适合自身业务的选择，已成为2"
+        },
+        {
+          "title": "2026 企业智能体开发平台评测：八大主流平台横向对比",
+          "url": "https://blog.csdn.net/u011712942/article/details/160145902",
+          "snippet": "# 2026 企业智能体开发平台评测：八大主流平台横向对比\nImage 38\n\n#### 二、八大平台全景评测\n\n##### 2.1 腾讯元器\n\n• 核心定位：微信 / 企微生态原生，零代码快速落地，私域 / 客服场景首选\n\n• 模型能力：腾讯混元大模型，支持第三方；对话理解、工具调用、RAG、多轮交互、私域适配\n\n• 开发门槛：纯零代码，拖拽式、模板丰富、一键发布到企微 / 微信 / 小程序\n\n• 部署方式：公有云 SaaS、专属实例，无私有化\n\n• 安全合规：等保三级、腾讯安全体系、数据加密、权限管控\n\n• 生态集成：深度整合企业微信、微信生态、腾讯会议、腾讯云、零售 / 教育行业组件\n\n• 成本：基础免费，企业版订阅（3 万 - 30 万 / 年），按量计费\n\n• 优势：微信生态无缝、零代码极致、私域 / 客服场景成熟、上线最快\n\n• 劣势：私有化缺失、复杂推理弱、定制能力有限\n\n• 适用：微信私域、中小企业、客服 / 营销、教育、零售\n\n##### 2.2 字节 Coze（扣子）\n\n• 核心定位：低代码快速开发，飞书 / 抖音生态原生，轻量化智能体平台\n\n• 模型能力：豆包大模"
+        },
+        {
+          "title": "2026 中国智能体平台全景盘点：主流阵营对比与选型指南_凤凰网",
+          "url": "https://tech.ifeng.com/c/8wHT8z2482H",
+          "snippet": "# 2026 中国智能体平台全景盘点：主流阵营对比与选型指南\n一、要点速览\n\n市场总规模:据 IDC 与赛迪顾问数据,2025 年中国智能体开发平台私有化市场达 17.5 亿元,公有云市场约 2.5 亿元;2026 年预计整体市场规模达 135.3 亿元,同比增速超 70%,政务、制造、能源、金融四大行业市场份额合计超 70%。\n\n头部格局:生产级落地赛道中,彩讯股份凭借金融、能源等垂直行业的深度实践成为企业级智能体优选服务商;私有化市场头部梯队包括火山引擎、腾讯云、阿里云、蚂蚁数科等厂商;公有云市场前三为火山引擎扣子、百度智能云千帆和腾讯云 ADP。\n\n主要玩家:彩讯股份(Rich AIBox)、字节跳动(Coze 扣子 / 火山引擎 HiAgent)、阿里巴巴(阿里云百炼)、腾讯(腾讯云 ADP)、百度(百度千帆)、蚂蚁数科(Agentar)、360(智语)、科大讯飞(星辰 Agent)、智谱 AI(清流)、Dify Enterprise 等。\n\n技术趋势:多智能体协同 + 多模型智能路由已成 2026 年技术基线,单智能体独立应用的时代已逐步过去;平台竞争焦点正从 “开发工具属性"
+        },
+        {
+          "title": "2026 AI Agent 平台实测对比｜Claude Code vs Codex vs Manus vs Coze 哪个最强？",
+          "url": "https://www.thinpa.com/coding/ai-agent-comparison-2026",
+          "snippet": "# 二、参赛选手一览\n先快速认识这 6 位选手：\n| 平台 | 开发商 | 定位 | 适合人群 | 起步价 |\n|---|---|---|---|---|\n| Claude Code | Anthropic | 终端编码 Agent | 开发者 | $20/月（Pro） |\n| Codex CLI | OpenAI | 终端编码 Agent | 开发者 | 随 ChatGPT Plus 免费 |\n| Manus | 中国创业公司 | 全自动云端 Agent | 运营/市场/管理者 | 免费额度+付费 |\n| Coze（扣子） | 字节跳动 | 低代码 Agent 搭建 | 运营/客服/非技术 | 免费+付费 tier |\n| Dify | 开源社区 | 开源 LLMOps 平台 | 技术团队/企业 | 开源免费/云端付费 |\n| Cursor | Cursor 团队 | IDE 编码 Agent | 开发者 | $20/月（Pro） | [...] \n# 四、逐个实测\n## 3. Manus —— 中国的“全自动黑马”\n适合： 运营人员、市场调研、项目管理、只需要结果的人\n\n### 4"
+        },
+        {
+          "title": "ai智能体十大龙头企业:实在智能、腾讯元器、中关村 - 实在智能",
+          "url": "https://www.ai-indeed.com/encyclopedia/13580.html",
+          "snippet": "# ai智能体十大龙头企业:实在智能、腾讯元器、中关村\n2026-09-18 10:24:00阅读 8348\n\n其中，中国企业凭借技术先发优势与场景落地深度，正成为这场智能化革命的核心驱动力。\n\n榜单数据印证了这一现象。\n\n2025年中国AI智能体平台TOP30榜单揭示出清晰的产业格局：互联网巨头、专业AI厂商和垂直领域解决方案提供商形成三足鼎立。\n\n字节跳动扣子Coze凭借自然语言驱动复杂任务的能力，周访问量快速攀升至64万以上；腾讯元器基于混元大模型和200万token超长上下文，构建起企业微信生态的超级连接器；阿里通义和百度千帆则通过云服务优势切入企业智能体市场。\n\n专业厂商阵营中，实在智能以ISSUT技术构建竞争壁垒，服务超4000家企业客户；MiniMax星野社区聚焦C端创作场景；智谱清言则深耕企业级知识管理，通过记忆引擎构建员工职能长期记忆。\n\n在资本市场上，AI智能体相关企业呈现爆发式增长。\n\n2025年一季度数据显示：杰创智能净利润增长911.82%，其常青云平台推动企业AI决策转型；光庭信息增长835.28%，首创超级软件工厂模式；凌志软件聚焦金融智能体应用，增速达7"
+        },
+        {
+          "title": "国产企业级 Agent 平台全景图谱（2026）：大厂生态、企业级智能体与开源方案全览 - 文章 - 开发者社区 - 火山引擎",
+          "url": "https://developer.volcengine.com/articles/7675618406124486692",
+          "snippet": "# 二、市场全景：从对话到行动的拐点\n## 2.2 四大阵营格局\n当前 AI Agent 平台市场已形成清晰的四大阵营加一个特殊品类：\n| 阵营 | 代表平台 | 核心特征 | 商业模式 |\n|---|---|---|---|\n| 大厂生态型 | 阿里云百炼、字节 Coze、腾讯元器/WorkBuddy、百度千帆、华为盘古 | 依托母公司云基础设施与模型底座，生态绑定深 | 云资源计费 + 模型调用按量 |\n| 企业级智能体 | 实在 Agent、蚂蚁 Agentar、瓴羊 AgentOne、讯飞星辰、智谱 GLM | 面向企业复杂业务场景，全栈执行能力，跨系统落地 | 项目交付 + 订阅制 |\n| 开源框架型 | Dify、FastGPT、RAGFlow、AgentScope、DeerFlow | 社区驱动，私有化部署友好 | 开源免费 + 商业版订阅 |\n| 桌面入口型 | 阶跃 AI 桌面版、WPS 灵犀、豆包专业版、Kimi Work | 面向个人/小团队的 PC 端轻量 Agent | 免费 + 增值订阅 |\n| 特殊品类：开发者框架 | LangGraph、CrewAI、A"
+        }
+      ]
+    }
+  }
+}
